@@ -1,0 +1,327 @@
+/* =============================================
+   affiliatepage.css — PropEA Affiliate Page
+   ============================================= */
+
+:root {
+  --navbar-height: 72px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Section ---------- */
+.affiliate-section {
+  width: 100%;
+  min-height: calc(100vh - var(--navbar-height));
+  background: #060c21;
+  color: #ffffff;
+  font-family: "Segoe UI", "Inter", Arial, sans-serif;
+  padding: 32px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- Layout Grid ---------- */
+.affiliate-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 80px 32px;
+  display: grid;
+  grid-template-columns: 44% 56%;
+  gap: 40px;
+  align-items: start;
+  min-height: calc(100vh - var(--navbar-height) - 80px - 62px);
+}
+
+/* ---------- Left Side ---------- */
+
+
+.affiliate-left h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+
+/* ---------- Left Side ---------- */
+.affiliate-left {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding-top: 15px;
+}
+
+.affiliate-left p {
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px; /* ← reduced from 144px so image sits higher */
+}
+
+/* ── Image ── */
+.affiliate-image {
+  width: 100%;
+  max-width: 600px;       /* ← increased from 430px */
+  height: auto;
+  max-height: none;       /* ← removed height cap */
+  object-fit: contain;
+  object-position: center;
+}
+
+/* ---------- Form Card ---------- */
+.affiliate-form-card {
+  background: #0e1530;
+  border: 1px solid #1e2a52;
+  border-radius: 12px;
+  padding: 22px 22px 28px;
+  position: relative;
+  z-index: 2;
+}
+
+.affiliate-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ---------- Inputs ---------- */
+.aff-input {
+  width: 100%;
+  height: 58px;
+  background: #080c24;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 0 22px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.aff-input::placeholder {
+  color: #8097d4;
+  opacity: 1;
+}
+
+.aff-input:focus {
+  background: #0d1130;
+  box-shadow: 0 0 0 2px rgba(99, 132, 241, 0.3);
+}
+
+/* ---------- Select ---------- */
+.aff-select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='rgba(128,151,212,0.8)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  padding-right: 44px;
+}
+
+.aff-select option {
+  background: #0e1530;
+  color: #e8eaed;
+}
+
+.aff-select.placeholder-active {
+  color: #8097d4;
+}
+
+/* ---------- Checkbox Row ---------- */
+.affiliate-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #a0b0e0;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.affiliate-checkbox input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: #4c6ef5;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.affiliate-checkbox a {
+  color: #00e5c8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.affiliate-checkbox a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Submit Button ---------- */
+.affiliate-submit {
+  width: 170px;
+  height: 52px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #c8f5c0 0%, #f2d07a 50%, #cc7de0 100%);
+  color: #0a0a1a;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 6px;
+  letter-spacing: 0.01em;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 18px rgba(180, 130, 230, 0.3);
+}
+
+.affiliate-submit:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 24px rgba(180, 130, 230, 0.45);
+}
+
+.affiliate-submit:active {
+  transform: translateY(0);
+}
+
+/* ---------- Telegram Bar ---------- */
+.telegram-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 62px;
+  background: #0b1142;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 -2px 20px rgba(0, 0, 0, 0.4);
+}
+
+.telegram-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.telegram-icon {
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.telegram-content button {
+  border: none;
+  border-radius: 24px;
+  padding: 10px 28px;
+  background: linear-gradient(90deg, #43c7ff, #3a7fff);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  box-shadow: 0 2px 12px rgba(67, 199, 255, 0.3);
+}
+
+.telegram-content button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* =============================================
+   Responsive
+   ============================================= */
+@media (max-width: 992px) {
+  .affiliate-container {
+    grid-template-columns: 1fr;
+    min-height: unset;
+    padding: 0 20px;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .affiliate-left {
+    padding-top: 0;
+  }
+
+  .affiliate-left p {
+    margin-bottom: 12px;
+  }
+
+  .affiliate-section {
+    padding: 24px 0 80px;
+  }
+
+  .affiliate-image {
+     max-width: 420px; /* ← increased from 300px */
+    max-height: none;
+  }
+
+  .telegram-content {
+    font-size: 15px;
+    gap: 10px;
+  }
+
+  .telegram-content button {
+    font-size: 15px;
+    padding: 9px 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .affiliate-left h1 {
+    font-size: 30px;
+  }
+
+  .affiliate-left p {
+    font-size: 17px;
+  }
+
+  .affiliate-form-card {
+    padding: 16px 14px 20px;
+  }
+  .affiliate-image {
+    max-width: 320px; /* ← increased for mobile too */
+  }
+
+  .aff-input {
+    height: 52px;
+    font-size: 15px;
+  }
+
+  .telegram-bar {
+    height: auto;
+    padding: 10px 12px;
+  }
+
+  .telegram-content {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,238 @@
+/* ─── Section ─── */
+.section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 0;
+  background: #090d1f;
+  position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  left: -120px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.section::after {
+  content: '';
+  position: absolute;
+  bottom: -60px;
+  right: 0;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ─── Container ─── */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: flex;
+  align-items: stretch; /* 🔥 change */
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Left column ─── */
+.leftCol {
+  flex: 0 0 520px;
+  min-width: 0;
+  z-index: 2;
+}
+
+/* ─── Heading ─── */
+.heading {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.1;
+  margin: 0 0 28px;
+  letter-spacing: -0.5px;
+}
+
+.brandName {
+  color: #ffffff;
+  position: relative;
+  display: inline-block;
+}
+
+.brandName::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #7c3aed);
+}
+
+/* ─── Body text ─── */
+.bodyText {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 40px;
+}
+
+.bodyText p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* ─── Button group ─── */
+.btnGroup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnSolid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 36px;
+  border-radius: 100px;
+  background: #ffffff;
+  color: #0a0d1c;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.btnSolid:hover {
+  opacity: 0.88;
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border-radius: 100px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  transition: border-color 0.2s, background 0.2s;
+  white-space: nowrap;
+}
+
+.btnOutline:hover {
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ─── Right column ─── */
+.rightCol {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  align-items: stretch; /* 🔥 change */
+  justify-content: flex-end;
+  margin-right: -60px;
+}
+
+.glowBg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 70% at 50% 50%,
+    rgba(109, 40, 217, 0.18) 0%,
+    rgba(79, 70, 229, 0.1) 40%,
+    transparent 55%
+  );
+  pointer-events: none;
+  border-radius: 30%;
+}
+
+.illustration {
+  width: 100%;
+  height: 100%; /* 🔥 important */
+  max-width: none; /* remove restriction */
+  object-fit: cover; /* ya contain if you don't want crop */
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 20px 60px rgba(109, 40, 217, 0.3));
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .leftCol {
+    flex: 0 0 420px;
+  }
+
+  .heading {
+    font-size: 2.8rem;
+  }
+
+  .illustration {
+    max-width: 550px;
+  }
+}
+
+@media (max-width: 860px) {
+  .container {
+    flex-direction: column-reverse;
+    gap: 40px;
+    padding: 0 32px;
+  }
+
+  .rightCol {
+    margin-right: 0;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .leftCol {
+    flex: none;
+    width: 100%;
+  }
+
+  .illustration {
+    max-width: 420px;
+  }
+
+  .heading {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .btnGroup {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

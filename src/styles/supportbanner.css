@@ -1,0 +1,91 @@
+.support-banner {
+  width: 100%;
+  height: 294px;
+   background: #030719;
+  position: relative;
+  overflow: hidden;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.support-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 63% 30%, rgba(255, 255, 255, 0.08), transparent 5%),
+    radial-gradient(circle at 18% 56%, rgba(255, 255, 255, 0.08), transparent 2px),
+    radial-gradient(circle at 37% 8%, rgba(255, 255, 255, 0.1), transparent 2px),
+    radial-gradient(circle at 64% 15%, rgba(255, 255, 255, 0.12), transparent 2px),
+    radial-gradient(circle at 96% 24%, rgba(255, 255, 255, 0.1), transparent 2px),
+    radial-gradient(circle at 58% 48%, rgba(120, 100, 255, 0.12), transparent 13%),
+    #070a24;
+}
+
+.support-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(ellipse at center, transparent 69%, rgba(80, 90, 180, 0.45) 70%, transparent 70.5%),
+    radial-gradient(ellipse at center, transparent 72%, rgba(80, 90, 180, 0.35) 73%, transparent 73.5%);
+  background-size: 700px 420px, 950px 560px;
+  background-position: center -70px, center -105px;
+  background-repeat: no-repeat;
+}
+
+.support-banner-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.support-banner-overlay h1 {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 800;
+  text-shadow: 3px 3px 0 rgba(255, 188, 69, 0.35);
+}
+
+.support-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.support-breadcrumb a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.support-breadcrumb span {
+  color: #ffffff;
+}
+
+.support-breadcrumb p {
+  margin: 0;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .support-banner {
+    height: 240px;
+  }
+
+  .support-banner-overlay h1 {
+    font-size: 34px;
+  }
+
+  .support-breadcrumb {
+    font-size: 18px;
+  }
+}

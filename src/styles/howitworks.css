@@ -1,0 +1,160 @@
+/* =============================================
+   HOW IT WORKS — PropEA
+   Exact match: propea.net screenshots
+   ============================================= */
+
+.hiw-section {
+  width: 100%;
+  padding: 80px 0 100px;
+    background: #020617;
+
+}
+
+/* ── Two-column grid ── */
+.hiw-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+/* ══════════════════════════
+   LEFT — image
+══════════════════════════ */
+.hiw-image-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hiw-diagram-img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+  /* subtle glow to match dark bg */
+  filter: drop-shadow(0 8px 40px rgba(30, 60, 120, 0.35));
+}
+
+/* ══════════════════════════
+   RIGHT — text content
+══════════════════════════ */
+.hiw-content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Heading */
+.hiw-heading {
+  font-size: clamp(2.2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+/* Body paragraphs */
+.hiw-body-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hiw-body-text p {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: #c5c8d8;
+  margin: 0;
+}
+
+/* ── Checklist ── */
+.hiw-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hiw-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+/* check icon sizing */
+.hiw-check-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── CTA Button ── */
+.hiw-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 15px 42px;
+  /* dark pill with border — exact match from screenshot */
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: all 0.25s ease;
+  margin-top: 4px;
+}
+
+.hiw-cta-btn:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.55);
+  transform: translateY(-2px);
+}
+
+/* ══════════════════════════
+   RESPONSIVE
+══════════════════════════ */
+@media (max-width: 1024px) {
+  .hiw-inner {
+    grid-template-columns: 1fr;
+    padding: 0 32px;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .hiw-check-item {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .hiw-cta-btn {
+    align-self: center;
+  }
+
+  .hiw-diagram-img {
+    max-width: 460px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hiw-section  { padding: 60px 0 70px; }
+  .hiw-inner    { padding: 0 20px; gap: 36px; }
+  .hiw-heading  { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+  .hiw-diagram-img { max-width: 100%; }
+  .hiw-cta-btn  { padding: 13px 32px; font-size: 0.95rem; }
+}

@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.propea.com
+
+# Sitemaps
+Sitemap: https://www.propea.com/sitemap.xml

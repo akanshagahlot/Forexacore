@@ -1,0 +1,465 @@
+/* ═══════════════════════════════════════
+   LOGIN PAGE
+═══════════════════════════════════════ */
+.login-page {
+  width: 100%;
+  min-height: 80vh;
+  background: #060c1e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  padding: 0px 0;
+  box-sizing: border-box;
+}
+
+/* ═══════════════════════════════════════
+   BACKGROUND DECORATIVE LAYER
+═══════════════════════════════════════ */
+.login-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ── Hexagons ── */
+.hex {
+  position: absolute;
+  border: 1.5px solid rgba(255, 255, 255, 0.07);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  background: transparent;
+}
+
+.hex-1 {
+  width: 110px;
+  height: 110px;
+  left: 4%;
+  top: 12%;
+  border-color: rgba(255, 255, 255, 0.06);
+  background: rgba(15, 25, 55, 0.5);
+}
+
+.hex-2 {
+  width: 75px;
+  height: 75px;
+  left: 2%;
+  top: 45%;
+  background: rgba(15, 25, 55, 0.45);
+}
+
+.hex-3 {
+  width: 140px;
+  height: 140px;
+  left: 14%;
+  top: 58%;
+  background: rgba(10, 18, 45, 0.6);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.hex-4 {
+  width: 90px;
+  height: 90px;
+  right: 6%;
+  top: 18%;
+  background: rgba(15, 25, 60, 0.55);
+}
+
+.hex-5 {
+  width: 60px;
+  height: 60px;
+  right: 18%;
+  top: 8%;
+  background: rgba(10, 20, 50, 0.4);
+}
+
+.hex-6 {
+  width: 120px;
+  height: 120px;
+  right: 2%;
+  bottom: 20%;
+  background: rgba(15, 25, 55, 0.5);
+}
+
+/* ── Blobs ── */
+.blob-bg {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(3px);
+}
+
+.blob-1 {
+  width: 200px;
+  height: 140px;
+  background: #0c1738;
+  left: 0;
+  top: 5%;
+  border-radius: 60% 40% 50% 50% / 40% 50% 50% 60%;
+  opacity: 0.85;
+}
+
+.blob-2 {
+  width: 130px;
+  height: 130px;
+  background: #0c1738;
+  left: 18%;
+  top: 3%;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+
+.blob-3 {
+  width: 180px;
+  height: 120px;
+  background: #0d1a40;
+  right: 0;
+  top: 30%;
+  border-radius: 50% 50% 60% 40% / 40% 60% 40% 60%;
+  opacity: 0.9;
+}
+
+.blob-4 {
+  width: 250px;
+  height: 160px;
+  background: #0b1535;
+  left: 5%;
+  bottom: 5%;
+  border-radius: 40% 60% 50% 50% / 60% 40% 60% 40%;
+  opacity: 0.8;
+}
+
+.blob-5 {
+  width: 110px;
+  height: 110px;
+  background: #0e1c42;
+  right: 10%;
+  bottom: 12%;
+  border-radius: 50%;
+  opacity: 0.75;
+}
+
+/* ── Scatter Dots ── */
+.dot {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.dot-1 {
+  width: 8px;
+  height: 8px;
+  background: #2a6bff;
+  left: 28%;
+  top: 35%;
+  opacity: 0.85;
+}
+
+.dot-2 {
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.25);
+  left: 35%;
+  top: 20%;
+}
+
+.dot-3 {
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  right: 30%;
+  top: 25%;
+}
+
+.dot-4 {
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.18);
+  left: 60%;
+  bottom: 30%;
+}
+
+.dot-5 {
+  width: 7px;
+  height: 7px;
+  background: rgba(80, 130, 255, 0.4);
+  left: 15%;
+  top: 55%;
+}
+
+.dot-6 {
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.15);
+  right: 25%;
+  bottom: 40%;
+}
+
+/* ── Small Geo Shapes ── */
+.geo {
+  position: absolute;
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.geo-1 {
+  width: 10px;
+  height: 10px;
+  left: 40%;
+  top: 28%;
+  transform: rotate(45deg);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.geo-2 {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  right: 35%;
+  top: 42%;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.geo-3 {
+  width: 8px;
+  height: 8px;
+  left: 55%;
+  bottom: 25%;
+  transform: rotate(45deg);
+  border-color: rgba(100, 150, 255, 0.25);
+}
+
+/* Dot grid pattern */
+.grid-lines {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 55px 55px;
+  opacity: 0.6;
+}
+
+/* Gear icon circle */
+.login-bg::before {
+  content: "⚙";
+  position: absolute;
+  right: 72px;
+  top: 55%;
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.15);
+  width: 54px;
+  height: 54px;
+  background: rgba(30, 45, 90, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 54px;
+  text-align: center;
+}
+
+/* Cloud icon circle */
+.login-bg::after {
+  content: "☁";
+  position: absolute;
+  right: 68px;
+  top: 40%;
+  font-size: 26px;
+  color: rgba(140, 160, 255, 0.3);
+  width: 54px;
+  height: 54px;
+  background: rgba(30, 50, 110, 0.45);
+  border-radius: 50%;
+  line-height: 54px;
+  text-align: center;
+}
+
+/* ═══════════════════════════════════════
+   LOGIN CARD
+═══════════════════════════════════════ */
+.login-card-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 680px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  background: rgba(10, 16, 38, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  position: relative;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 30px 80px rgba(0, 0, 0, 0.5);
+  /* natural height — content driven, no fixed height */
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 44px 44px 48px;
+  box-sizing: border-box;
+}
+
+/* Close button */
+.card-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: transparent;
+  border: none;
+  color: rgba(200, 80, 60, 0.7);
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 6px;
+  transition: color 0.2s;
+}
+
+.card-close-btn:hover {
+  color: rgba(220, 80, 60, 1);
+}
+
+.login-title {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+}
+
+.login-subtitle {
+  margin: 0 0 32px;
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* ── Form ── */
+.login-form {
+  width: 100%;
+}
+
+.login-input-group {
+  display: flex;
+  align-items: center;
+  background: rgba(20, 30, 65, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+  padding: 7px 7px 7px 24px;
+  gap: 12px;
+}
+
+.login-email-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #3a7fff;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  min-width: 0;
+  height: 46px;
+}
+
+.login-email-input::placeholder {
+  color: #3a7fff;
+  opacity: 0.85;
+}
+
+.login-signin-btn {
+  background: #ffffff;
+  color: #0a0f22;
+  border: none;
+  border-radius: 50px;
+  padding: 13px 32px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s, transform 0.15s;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  flex-shrink: 0;
+}
+
+.login-signin-btn:hover {
+  background: #e8eaf0;
+  transform: scale(1.02);
+}
+
+.login-signin-btn:active {
+  transform: scale(0.98);
+}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media (max-width: 640px) {
+  .login-page {
+    padding: 150px 0;
+    align-items: flex-start;
+  }
+
+  .login-card-wrapper {
+    padding: 0 16px;
+  }
+
+  .login-card {
+    padding: 32px 20px 36px;
+    height: auto;
+    border-radius: 14px;
+  }
+
+  .login-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .login-subtitle {
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+
+  .login-input-group {
+    flex-direction: column;
+    border-radius: 14px;
+    padding: 14px 16px;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .login-email-input {
+    height: auto;
+    font-size: 13px;
+  }
+
+  .login-signin-btn {
+    width: 100%;
+    height: 44px;
+    justify-content: center;
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+
+  .hex-3,
+  .hex-6,
+  .blob-4,
+  .blob-2 {
+    display: none;
+  }
+
+  .login-bg::before,
+  .login-bg::after {
+    display: none;
+  }
+}

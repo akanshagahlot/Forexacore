@@ -1,0 +1,218 @@
+/* ─── Section ─── */
+.section {
+  width: 100%;
+  padding: 80px 0 100px;
+  background: transparent;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+}
+
+/* ─── Left column ─── */
+.leftCol {
+  flex: 0 0 360px;
+  position: sticky;
+  top: 120px;
+}
+
+/* ─── Heading ─── */
+.heading {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.18;
+  margin: 0 0 24px;
+  letter-spacing: -0.5px;
+}
+
+/* "Any " and "We have Answers!" — plain white */
+.headingWhite {
+  color: #ffffff;
+}
+
+/* ── Per-character colors for "Questions?" — exact match to screenshot ── */
+/* Q = bright cyan/teal */
+.q1  { color: #22d3ee; }
+/* u = teal-green */
+.q2  { color: #34d399; }
+/* e = light green */
+.q3  { color: #6ee7b7; }
+/* s = soft teal */
+.q4  { color: #5eead4; }
+/* t = lavender */
+.q5  { color: #a5b4fc; }
+/* i = medium purple */
+.q6  { color: #a78bfa; }
+/* o = violet */
+.q7  { color: #c084fc; }
+/* n = pink-violet */
+.q8  { color: #e879f9; }
+/* s = hot pink */
+.q9  { color: #f472b6; }
+/* ? = rose pink */
+.q10 { color: #fb7185; }
+
+/* ─── Subtext ─── */
+.subtext {
+  font-size: 0.97rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 0 32px;
+  line-height: 1.5;
+}
+
+/* ─── Button group ─── */
+.btnGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  text-align: center;
+  padding: 13px 28px;
+  border-radius: 100px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  width: fit-content;
+  min-width: 180px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  border-color: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ─── Right column: accordion ─── */
+.rightCol {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Each FAQ item ─── */
+.item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Question button ─── */
+.questionBtn {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 24px 0;
+  width: 100%;
+  text-align: left;
+}
+
+.questionText {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.4;
+  flex: 1;
+  transition: color 0.2s;
+}
+
+/* Open question → golden amber, exact match to screenshot */
+.questionActive {
+  color: #f59e0b;
+}
+
+.chevron {
+  flex-shrink: 0;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 2px;
+  transition: color 0.2s;
+}
+
+.chevronActive {
+  color: #f59e0b;
+}
+
+/* ─── Answer panel ─── */
+.answer {
+  padding: 0 0 22px;
+  animation: slideDown 0.22s ease;
+}
+
+.answer p {
+  font-size: 0.97rem;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Blue link inside answer */
+.answerLink {
+  color: #60a5fa;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.answerLink:hover {
+  color: #93c5fd;
+}
+
+/* ─── Divider ─── */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ─── Slide-down animation ─── */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 960px) {
+  .container {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .leftCol {
+    flex: none;
+    position: static;
+    width: 100%;
+  }
+
+  .heading {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.9rem;
+  }
+
+  .questionText {
+    font-size: 1rem;
+  }
+}

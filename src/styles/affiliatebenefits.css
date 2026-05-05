@@ -1,0 +1,295 @@
+.affiliate-benefits-section {
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 22% 7%, rgba(72, 255, 216, 0.18), transparent 16%),
+    radial-gradient(circle at 84% 36%, rgba(211, 62, 174, 0.28), transparent 19%),
+    #030719;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  padding: 60px 0 110px;
+  position: relative;
+  overflow: hidden;
+}
+
+.affiliate-benefits-container {
+  max-width: 1116px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.benefit-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.benefit-card {
+  height: 254px;
+  background: #12172f;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+  padding: 62px 28px 18px;
+}
+
+.benefit-card img {
+  position: absolute;
+  left: 28px;
+  top: 18px;
+  width: 155px;
+  height: 155px;
+  object-fit: contain;
+}
+
+.benefit-card h3 {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 70px 162px;
+  font-size: 26px;
+  line-height: 1.05;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.benefit-card p {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 18px;
+  margin: 0;
+  text-align: center;
+  color: #b8c6ff;
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.earning-card {
+  background: #12172f;
+  border-radius: 12px;
+  min-height: 430px;
+  padding: 64px 18px 28px;
+}
+
+.earning-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  margin-bottom: 54px;
+}
+
+.ref-box {
+  width: 165px;
+  height: 62px;
+  border: 3px solid rgba(126, 116, 221, 0.65);
+  border-radius: 4px;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.user-icon {
+  color: #b8c6ff;
+  font-size: 25px;
+}
+
+.amount {
+  color: #ffffff;
+  font-size: 31px;
+  font-weight: 500;
+  min-width: 120px;
+  text-align: center;
+}
+
+.earning-text {
+  color: #b8c6ff;
+  font-size: 22px;
+  line-height: 1.1;
+  font-weight: 500;
+}
+
+.range-wrapper {
+  width: 100%;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.earning-range {
+  width: 100%;
+  height: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 20px;
+  background: #514692;
+  outline: none;
+  cursor: pointer;
+}
+
+.earning-range::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 30px;
+  height: 30px;
+  background: #f2ca75;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(242, 202, 117, 0.55);
+}
+
+.earning-range::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  background: #f2ca75;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(242, 202, 117, 0.55);
+}
+
+.earning-range::-moz-range-track {
+  height: 10px;
+  background: #514692;
+  border-radius: 20px;
+}
+
+.earning-content {
+  text-align: center;
+}
+
+.earning-content h3 {
+  color: #b8c6ff;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 3px;
+}
+
+.earning-content p {
+  color: #b8c6ff;
+  font-size: 17px;
+  line-height: 1.45;
+  font-weight: 500;
+  margin: 0 auto 40px;
+  max-width: 1080px;
+}
+
+.earning-content button {
+  width: 257px;
+  height: 57px;
+  border: none;
+  border-radius: 40px;
+  background: #3a078b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.earning-content button:hover {
+  background: #4d0bb8;
+  transform: translateY(-2px);
+}
+
+.earning-note {
+  display: block;
+  color: #7f8ac8;
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+.telegram-strip {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  min-height: 62px;
+  background: #0b1142;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  color: #ffffff;
+}
+
+.telegram-plane {
+  color: #229eff;
+  font-size: 43px;
+  line-height: 1;
+}
+
+.telegram-strip strong {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.telegram-strip button {
+  border: none;
+  border-radius: 24px;
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #43c7ff, #377cff);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .benefit-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit-card h3 {
+    margin-left: 170px;
+  }
+
+  .earning-top {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .affiliate-benefits-section {
+    padding-bottom: 150px;
+  }
+
+  .benefit-card {
+    height: 270px;
+  }
+
+  .benefit-card img {
+    width: 125px;
+  }
+
+  .benefit-card h3 {
+    margin-left: 135px;
+    font-size: 23px;
+  }
+
+  .earning-top {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .amount {
+    font-size: 28px;
+  }
+
+  .range-wrapper {
+    margin-bottom: 45px;
+  }
+
+  .telegram-strip {
+    flex-wrap: wrap;
+    padding: 10px;
+    text-align: center;
+  }
+}

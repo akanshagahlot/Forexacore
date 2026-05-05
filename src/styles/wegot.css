@@ -1,0 +1,268 @@
+.main {
+  background: #020617;
+  font-family: "Segoe UI", sans-serif;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.main::before {
+  content: "";
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(
+    circle,
+    rgba(90, 80, 255, 0.35) 0%,
+    rgba(40, 20, 120, 0.25) 40%,
+    transparent 70%
+  );
+  filter: blur(90px);
+  z-index: 0;
+}
+
+.section {
+  padding: 20px 80px 80px 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* 🔥 important change */
+  gap: 60px;
+}
+
+.imgBox {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* ❌ remove min-height */
+}
+
+.imgBox img {
+  width: 100%;
+  height: 100%; /* 🔥 makes image fill container */
+  object-fit: cover; /* keeps image proportional */
+  border-radius: 10px; /* optional */
+}
+
+.textBox {
+  width: 50%;
+}
+
+.textBox h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.textBox p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+
+.textBox ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.textBox li {
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.textBox li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #4f6cff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #6ee7ff;
+  background: transparent;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: rgba(110, 231, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.rightContent {
+  width: 50%;
+}
+
+.rightContent p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+.platforms {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.platform-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.platform-item span {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.platform-item strong {
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 20px 24px 60px 24px;
+  }
+
+  .flex {
+    flex-direction: column;
+  }
+
+  .textBox,
+  .imgBox,
+  .rightContent {
+    width: 100%;
+  }
+
+  .imgBox {
+    min-height: auto;
+  }
+
+  .textBox h2 {
+    font-size: 34px;
+  }
+}
+
+.textBox p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+
+/* LIST */
+.textBox ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.textBox li {
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.textBox li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #4f6cff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* BUTTON */
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #6ee7ff;
+  background: transparent;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: rgba(110, 231, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* RIGHT CONTENT */
+.rightContent {
+  width: 50%;
+}
+
+.rightContent p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+/* PLATFORM ICONS */
+.platforms {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 24px;
+  }
+
+  .flex {
+    flex-direction: column;
+  }
+
+  .textBox,
+  .imgBox,
+  .rightContent {
+    width: 100%;
+  }
+
+  .imgBox {
+    min-height: auto;
+  }
+
+  .textBox h2 {
+    font-size: 34px;
+  }
+}

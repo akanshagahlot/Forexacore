@@ -1,0 +1,233 @@
+/* =============================================
+   FOOTER — PropEA
+   Telegram Banner + Logo + Tagline + Links
+   ============================================= */
+
+.footer {
+  position: relative;
+  background: #090d1f;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+/* ── Telegram banner outer wrap — gives space for image overflow ── */
+.footer-telegram-wrap {
+  padding: 60px 32px 0;
+}
+
+/* ── Telegram CTA Banner ── */
+.footer-telegram-banner {
+  position: relative;
+  background: linear-gradient(135deg, #0e1a3a 0%, #0d1f4a 50%, #0a1535 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 28px 52px 28px 0;
+  min-height: 140px;
+  overflow: visible;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 3D phone image — floats above the banner */
+
+
+/* Text */
+.footer-telegram-text {
+  flex: 1;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* "Join Now" — gradient pill button */
+.footer-telegram-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 36px;
+  border-radius: 100px;
+  background: linear-gradient(
+    135deg,
+    #a3e635 0%,
+    #4ade80 30%,
+    #38bdf8 65%,
+    #a855f7 100%
+  );
+  color: #0a0d1c;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  box-shadow: 0 4px 24px rgba(168, 85, 247, 0.3);
+}
+
+.footer-telegram-btn:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+}
+
+/* ── Bottom: logo + tagline + links ── */
+.footer-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 32px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+/* ── Brand / Logo ── */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 0 24px rgba(168, 85, 247, 0.2);
+}
+
+.footer-logo-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.footer-logo-text {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+/* ── Tagline ── */
+.footer-tagline {
+  font-size: 0.97rem;
+  line-height: 1.72;
+  color: rgba(255, 255, 255, 0.45);
+  max-width: 560px;
+  margin: 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ── Nav Links ── */
+.footer-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 2px;
+  margin-top: 8px;
+}
+
+.footer-link {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #60a5fa;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(96, 165, 250, 0.5);
+  border-radius: 4px;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+
+.footer-link:hover {
+  color: #93c5fd;
+  text-decoration-color: #93c5fd;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .footer-telegram-wrap {
+    padding: 50px 20px 0;
+  }
+
+  .footer-telegram-banner {
+    gap: 24px;
+    padding: 28px 32px 28px 0;
+  }
+
+  .footer-telegram-img {
+    width: 170px;
+  }
+
+  .footer-telegram-text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .footer-telegram-banner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 24px 32px;
+    gap: 18px;
+  }
+
+  .footer-telegram-img-wrap {
+    margin-top: -50px;
+    margin-left: 0;
+  }
+
+  .footer-telegram-img {
+    width: 150px;
+  }
+
+  .footer-telegram-btn {
+    width: 100%;
+  }
+
+  .footer-inner {
+    padding: 40px 20px 36px;
+  }
+
+  .footer-logo-text {
+    font-size: 1.6rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-telegram-wrap {
+    padding: 40px 14px 0;
+  }
+
+  .footer-logo-text {
+    font-size: 1.4rem;
+  }
+
+  .footer-link {
+    font-size: 0.84rem;
+    padding: 4px 8px;
+  }
+}

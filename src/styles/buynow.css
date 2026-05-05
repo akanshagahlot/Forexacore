@@ -1,0 +1,415 @@
+/* =============================================
+   buynow.css — PropEA Buy Now Page Styles
+   ============================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Wrapper ---------- */
+/*
+  KEY SPACING FIX:
+  - Remove large top/bottom padding from wrapper
+  - Use min-height: calc(100vh - var(--navbar-height)) so the section
+    fills exactly the viewport below the navbar.
+  - Set --navbar-height to match your actual navbar height (e.g. 72px).
+    If your navbar is fixed/sticky, also add padding-top equal to navbar height
+    so content doesn't go under it.
+*/
+:root {
+  --navbar-height: 72px; /* ← adjust this to your actual navbar height */
+}
+
+.buynow-wrapper {
+  position: relative;
+  /* Fills screen below navbar exactly */
+  min-height: calc(100vh - var(--navbar-height));
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  /* Small vertical padding so card never kisses the edges on short screens */
+  padding: 24px 24px;
+  font-family: "Segoe UI", "Inter", sans-serif;
+  /* Fallback bg colour while image loads */
+  background: #060b1e;
+}
+
+/* ---------- Background image layer ---------- */
+/*
+  The <Image fill> component from Next.js needs a positioned parent.
+  position:absolute + inset:0 on .buynow-bg covers the full wrapper.
+  The img itself gets object-fit:cover via the class below.
+*/
+.buynow-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* Next.js <Image fill> renders an <img> — make it cover */
+.buynow-bg-img {
+  object-fit: cover;
+  object-position: center;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Semi-transparent dark overlay so text/form stays readable */
+.buynow-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 11, 30, 0.72);
+}
+
+/* ---------- Animated background blobs ---------- */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatBlob 10s ease-in-out infinite alternate;
+}
+
+.blob-1 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #3b5bdb, #1971c2);
+  top: -120px;
+  left: -100px;
+  animation-delay: 0s;
+}
+
+.blob-2 {
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(circle, #6741d9, #3b5bdb);
+  bottom: -80px;
+  right: -80px;
+  animation-delay: 3s;
+}
+
+.blob-3 {
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, #1c7ed6, #4263eb);
+  top: 50%;
+  left: 35%;
+  animation-delay: 6s;
+}
+
+@keyframes floatBlob {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, 40px) scale(1.08); }
+}
+
+/* ---------- Main container ---------- */
+/* ---------- Main container ---------- */
+.buynow-container {
+  position: relative;
+  padding-top: 60px;;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px; /* ← reduced from 40px to give illustration more room */
+  max-width: 1300px; /* ← increased from 1200px */
+  width: 100%;
+}
+/* ---------- Left illustration ---------- */
+/* ---------- Left illustration ---------- */
+.buynow-illustration {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 640px; /* ← increased from 520px */
+}
+
+.illustration-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 40px rgba(63, 114, 229, 0.3));
+  animation: floatImage 5s ease-in-out infinite alternate;
+  min-width: 420px; /* ← added to enforce a minimum size */
+}
+
+@keyframes floatImage {
+  0%   { transform: translateY(0px); }
+  100% { transform: translateY(-18px); }
+}
+
+/* ---------- Card ---------- */
+.buynow-card {
+  flex: 1;
+  max-width: 560px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 44px 40px 48px;
+  box-shadow:
+    0 8px 40px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+/* ---------- Title ---------- */
+.buynow-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: 0.01em;
+  margin-bottom: 6px;
+}
+
+.buynow-subtitle {
+  font-size: 0.97rem;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.buynow-subtitle::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, #3b5bdb, #6741d9);
+  margin: 14px auto 0;
+  border-radius: 2px;
+}
+
+/* ---------- Form ---------- */
+.buynow-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  width: 100%;
+}
+
+/* ---------- Inputs & Selects ---------- */
+.form-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50px;
+  color: #e8eaed;
+  font-size: 0.95rem;
+  padding: 14px 22px;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s, background 0.25s;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.form-input:focus {
+  border-color: rgba(99, 102, 241, 0.65);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.4)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  padding-right: 44px;
+  cursor: pointer;
+}
+
+.form-select option {
+  background: #0f1a3a;
+  color: #e8eaed;
+}
+
+.placeholder-active {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* ---------- Promo row ---------- */
+.promo-group {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.promo-input {
+  flex: 1;
+  border-radius: 50px;
+}
+
+.promo-applied {
+  border-color: rgba(52, 211, 153, 0.6) !important;
+  color: #34d399 !important;
+}
+
+.apply-btn {
+  flex-shrink: 0;
+  padding: 13px 28px;
+  border-radius: 50px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.93rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+
+.apply-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.45);
+  transform: scale(1.03);
+}
+
+/* ---------- Checkbox ---------- */
+.checkbox-group {
+  margin-top: 2px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.checkbox-input {
+  display: none;
+}
+
+.checkbox-custom {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.2s, border-color 0.2s;
+  position: relative;
+}
+
+.checkbox-input:checked + .checkbox-custom {
+  background: linear-gradient(135deg, #4c6ef5, #6741d9);
+  border-color: transparent;
+}
+
+.checkbox-input:checked + .checkbox-custom::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 6px;
+  height: 10px;
+  border: 2px solid #fff;
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.checkbox-text {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.5;
+}
+
+.policy-link {
+  color: #74c0fc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.policy-link:hover {
+  color: #a5d8ff;
+  text-decoration: underline;
+}
+
+/* ---------- Submit button ---------- */
+.submit-btn {
+  width: 100%;
+  margin-top: 6px;
+  padding: 15px 24px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #b5c5ff 0%, #d4aaff 50%, #ffc8e8 100%);
+  color: #1a1a2e;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.2s, transform 0.18s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(164, 128, 255, 0.3);
+}
+
+.submit-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(164, 128, 255, 0.45);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.lock-icon {
+  font-size: 0.95rem;
+}
+
+/* =============================================
+   Responsive
+   ============================================= */
+@media (max-width: 900px) {
+  .buynow-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .buynow-illustration {
+    max-width: 480px; /* ← increased from 360px */
+  }
+
+  .buynow-card {
+    padding: 36px 28px 40px;
+  }
+}
+@media (max-width: 480px) {
+  .buynow-title {
+    font-size: 1.9rem;
+  }
+
+  .buynow-card {
+    padding: 28px 18px 32px;
+    border-radius: 16px;
+  }
+
+  .promo-group {
+    flex-direction: column;
+  }
+
+  .apply-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,146 @@
+.prof-review {
+  width: 100%;
+  min-height: 645px;
+  background-color: #080b1a;
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+  position: relative;
+  padding: 88px 0 0;
+}
+
+.prof-review::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 75% 50%, rgba(122, 64, 255, 0.18), transparent 36%),
+    radial-gradient(circle at 24% 60%, rgba(34, 105, 255, 0.12), transparent 38%);
+  pointer-events: none;
+}
+
+.prof-review h2 {
+  text-align: center;
+  font-size: 50px;
+  line-height: 1;
+  font-weight: 800;
+  margin: 0 0 52px;
+  letter-spacing: -1px;
+  position: relative;
+  z-index: 2;
+}
+
+.video-row {
+  width: 82%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.video-card {
+  height: 362px;
+  border: 1.5px solid #7fefff;
+  border-radius: 10px;
+  background: rgba(7, 12, 40, 0.75);
+  padding: 19px;
+  position: relative;
+  display: block;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #242424;
+  display: block;
+}
+
+.play-btn {
+  width: 68px;
+  height: 48px;
+  border-radius: 14px;
+  background: #ff0000;
+  color: #ffffff;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Telegram bottom bar */
+.telegram-bar {
+  height: 62px;
+  margin-top: 80px;
+  background: #071052;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  font-weight: 800;
+  position: relative;
+  z-index: 3;
+}
+
+.telegram-bar p {
+  margin: 0;
+  font-size: 20px;
+}
+
+.telegram-icon {
+  font-size: 44px;
+  color: #1ba7ff;
+  line-height: 1;
+}
+
+.telegram-bar button {
+  border: none;
+  border-radius: 22px;
+  background: linear-gradient(90deg, #34b7ff, #8b5cff);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  padding: 8px 22px;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .video-row {
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .prof-review {
+    padding-top: 70px;
+  }
+}
+
+@media (max-width: 650px) {
+  .prof-review h2 {
+    font-size: 36px;
+  }
+
+  .video-row {
+    grid-template-columns: 1fr;
+  }
+
+  .video-card {
+    height: 330px;
+  }
+
+  .telegram-bar {
+    height: auto;
+    padding: 14px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+}

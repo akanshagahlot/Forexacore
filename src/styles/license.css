@@ -1,0 +1,475 @@
+/* ═══════════════════════════════════════
+   LICENSE PAGE
+═══════════════════════════════════════ */
+.license-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #060c1e;
+  position: relative;
+  overflow: hidden;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  padding-top: 80px; /* navbar offset */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ═══════════════════════════════════════
+   BACKGROUND DECORATIVES
+═══════════════════════════════════════ */
+.license-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ── Hexagons ── */
+.lhex {
+  position: absolute;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.lhex-1 {
+  width: 120px;
+  height: 120px;
+  background: rgba(15, 25, 60, 0.7);
+  border: 1px solid rgba(255,255,255,0.05);
+  left: 2%;
+  top: 10%;
+}
+
+.lhex-2 {
+  width: 80px;
+  height: 80px;
+  background: rgba(12, 20, 50, 0.6);
+  left: 0%;
+  top: 45%;
+}
+
+.lhex-3 {
+  width: 100px;
+  height: 100px;
+  background: rgba(15, 25, 60, 0.65);
+  left: 8%;
+  bottom: 10%;
+}
+
+.lhex-4 {
+  width: 70px;
+  height: 70px;
+  background: rgba(15, 22, 55, 0.5);
+  right: 1%;
+  top: 50%;
+}
+
+/* ── Blobs ── */
+.lblob {
+  position: absolute;
+  filter: blur(4px);
+  border-radius: 50%;
+}
+
+.lblob-1 {
+  width: 220px;
+  height: 150px;
+  background: #0b1535;
+  left: 0;
+  top: 0;
+  border-radius: 60% 40% 50% 50% / 40% 60% 40% 60%;
+  opacity: 0.9;
+}
+
+.lblob-2 {
+  width: 160px;
+  height: 200px;
+  background: #0d1840;
+  left: 5%;
+  bottom: 0;
+  border-radius: 45% 55% 60% 40% / 55% 45% 55% 45%;
+  opacity: 0.85;
+}
+
+.lblob-3 {
+  width: 140px;
+  height: 140px;
+  background: #0c1638;
+  right: 0;
+  bottom: 20%;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+/* ── Dots ── */
+.ldot {
+  position: absolute;
+  border-radius: 50%;
+}
+
+/* large blue dot */
+.ldot-1 {
+  width: 14px;
+  height: 14px;
+  background: #2060ff;
+  left: 38%;
+  top: 22%;
+  opacity: 0.9;
+  box-shadow: 0 0 10px rgba(32, 96, 255, 0.5);
+}
+
+/* large purple/teal dot */
+.ldot-2 {
+  width: 22px;
+  height: 22px;
+  background: #3b5bff;
+  left: 43%;
+  top: 40%;
+  opacity: 0.85;
+  box-shadow: 0 0 14px rgba(59, 91, 255, 0.45);
+}
+
+/* small blue dot */
+.ldot-3 {
+  width: 8px;
+  height: 8px;
+  background: #4a7fff;
+  left: 55%;
+  top: 18%;
+  opacity: 0.7;
+}
+
+/* small pink dot */
+.ldot-4 {
+  width: 10px;
+  height: 10px;
+  background: #e040fb;
+  left: 30%;
+  top: 17%;
+  opacity: 0.5;
+}
+
+.ldot-5 {
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  left: 48%;
+  top: 30%;
+}
+
+/* ── Geo shapes ── */
+.lgeo {
+  position: absolute;
+  border: 1.5px solid rgba(255, 255, 255, 0.12);
+}
+
+.lgeo-1 {
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  top: 16%;
+  transform: rotate(45deg);
+  border-color: rgba(220, 80, 60, 0.55);
+}
+
+.lgeo-2 {
+  width: 8px;
+  height: 8px;
+  left: 36%;
+  top: 35%;
+  transform: rotate(45deg);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Dot grid */
+.lgrid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 50px 50px;
+  opacity: 0.7;
+}
+
+/* ═══════════════════════════════════════
+   TAB BUTTONS — top right
+═══════════════════════════════════════ */
+.license-tabs {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: 32px 60px 0;
+}
+
+.ltab-btn {
+  padding: 12px 30px;
+  border-radius: 50px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: rgba(30, 40, 80, 0.6);
+  color: rgba(255, 255, 255, 0.5);
+  transition: all 0.25s ease;
+  letter-spacing: 0.1px;
+}
+
+.ltab-btn:hover {
+  color: #fff;
+  background: rgba(40, 55, 100, 0.8);
+}
+
+/* Active — yellow-green gradient (Re-assign) */
+.ltab-active-yellow {
+  background: linear-gradient(120deg, #d4f56a, #b8e060, #c8d85a) !important;
+  color: #1a2a00 !important;
+  box-shadow: 0 4px 18px rgba(180, 220, 60, 0.3);
+}
+
+/* Active — pink-purple gradient (View Licenses) */
+.ltab-active-pink {
+  background: linear-gradient(120deg, #e8b4f8, #c878e8, #d4a0f0) !important;
+  color: #2a0040 !important;
+  box-shadow: 0 4px 18px rgba(200, 120, 240, 0.3);
+}
+
+/* ═══════════════════════════════════════
+   MAIN CONTENT LAYOUT
+═══════════════════════════════════════ */
+.license-content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 40px 80px;
+  gap: 0;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+/* ── Left image col ── */
+/* ── Left image col ── */
+.license-image-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 20px;
+}
+
+.license-3d-img {
+  width: 100%;
+  max-width: 560px; /* ← increased from 420px */
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(80, 60, 200, 0.25));
+}
+
+/* ── Right form card ── */
+.license-card {
+  background: rgba(8, 14, 36, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 52px 52px 56px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    0 24px 70px rgba(0, 0, 0, 0.5);
+  box-sizing: border-box;
+}
+
+.license-card-title {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+}
+
+.license-card-subtitle {
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 15px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.55;
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.license-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(100, 120, 255, 0.4),
+    transparent
+  );
+  margin-bottom: 30px;
+}
+
+/* ── Form ── */
+.license-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.license-input-wrap {
+  margin-bottom: 16px;
+}
+
+.license-input {
+  width: 100%;
+  background: rgba(16, 24, 54, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  font-weight: 400;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  outline: none;
+  padding: 0 22px;
+  height: 58px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.license-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.license-input:focus {
+  border-color: rgba(100, 140, 255, 0.45);
+  background: rgba(20, 30, 65, 0.9);
+}
+
+/* ── Submit button ── */
+.license-submit-btn {
+  margin-top: 10px;
+  width: 180px;
+  height: 56px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(
+    110deg,
+    #d4f56a 0%,
+    #e8b060 40%,
+    #d878e8 80%,
+    #c060f0 100%
+  );
+  color: #1a1a00;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  transition: opacity 0.2s, transform 0.15s;
+  box-shadow: 0 6px 24px rgba(180, 120, 220, 0.3);
+}
+
+.license-submit-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.license-submit-btn:active {
+  transform: scale(0.98);
+}
+
+.submit-icon {
+  font-size: 14px;
+}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media (max-width: 900px) {
+  .license-content {
+    grid-template-columns: 1fr;
+    padding: 20px 24px 60px;
+    gap: 40px;
+  }
+
+  .license-image-col {
+    padding-right: 0;
+    justify-content: center;
+  }
+
+  .license-3d-img {
+    max-width: 380px;
+  }
+
+  .license-tabs {
+    padding: 24px 24px 0;
+  }
+
+  .license-card {
+    padding: 36px 28px 40px;
+  }
+
+  .license-card-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 560px) {
+  .license-tabs {
+    padding: 20px 16px 0;
+    gap: 10px;
+  }
+
+  .ltab-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .license-card {
+    padding: 28px 18px 32px;
+    border-radius: 14px;
+  }
+
+  .license-card-title {
+    font-size: 26px;
+  }
+
+  .license-card-subtitle {
+    font-size: 13px;
+  }
+
+  .license-input {
+    height: 52px;
+    font-size: 14px;
+  }
+
+  .license-submit-btn {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .license-3d-img {
+    max-width: 280px;
+  }
+
+  .lhex-3,
+  .lhex-4,
+  .lblob-2 {
+    display: none;
+  }
+}

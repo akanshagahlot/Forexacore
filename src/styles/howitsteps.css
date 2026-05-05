@@ -1,0 +1,152 @@
+/* =============================================
+   HOW IT WORKS / STEPS — PropEA
+   Plain CSS (no CSS Modules)
+   ============================================= */
+
+.hiw-section {
+  width: 100%;
+  padding: 60px 0 80px;
+  background: #020617;
+
+}
+
+.hiw-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Row card ── */
+.hiw-steps-row {
+  display: flex;
+  align-items: stretch;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* ── Each step wrapper ── */
+.hiw-step-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  position: relative;
+}
+
+/* ── Step card ── */
+.hiw-step-card {
+  flex: 1;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* divider between cards */
+.hiw-step-wrapper:not(:last-child) .hiw-step-card {
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ── Icon ── */
+
+/* ── Icon gradient ── */
+.hiw-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 4px;
+}
+
+.step-svg {
+  width: 48px;
+  height: 48px;
+  /* Gradient filter to colorize the icon */
+  filter: hue-rotate(0deg) saturate(1.5);
+}
+
+/* Apply gradient color via a wrapper with mix-blend-mode trick */
+.hiw-icon-gradient {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hiw-icon-gradient::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #a855f7 0%, #38d9f5 50%, #4fc97e 100%);
+  mix-blend-mode: color;
+  border-radius: 4px;
+  pointer-events: none;
+}
+/* ── Text ── */
+.hiw-step-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.hiw-step-desc {
+  font-size: 0.97rem;
+  color: rgba(255, 255, 255, 0.52);
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* ── Arrow button ── */
+.hiw-arrow-wrap {
+  position: relative;
+  margin: 0 -20px;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1a1730;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 4px rgba(26, 23, 48, 0.8);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hiw-steps-row {
+    flex-direction: column;
+    border-radius: 16px;
+  }
+
+  .hiw-step-wrapper {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hiw-step-card {
+    padding: 32px 28px;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    width: 100%;
+  }
+
+  /* last card no bottom border */
+  .hiw-step-wrapper:last-child .hiw-step-card {
+    border-bottom: none;
+  }
+
+  .hiw-arrow-wrap {
+    margin: -20px 0;
+    transform: rotate(90deg);
+  }
+}

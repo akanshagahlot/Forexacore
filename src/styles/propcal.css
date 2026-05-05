@@ -1,0 +1,526 @@
+.propcal-page {
+  min-height: 100vh;
+  background: #070a25;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  padding: 90px 8%;
+  font-family: "Inter", sans-serif;
+}
+
+.propcal-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 30%, rgba(98, 75, 255, 0.25), transparent 28%),
+    radial-gradient(circle at 85% 40%, rgba(195, 92, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #090b2d 0%, #070820 100%);
+  opacity: 1;
+}
+
+.propcal-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 95px 95px;
+}
+
+.propcal-container {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+/* ─── TOP DROPDOWN SELECTOR ─── */
+.top-select-wrap {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.top-select {
+  width: 100%;
+  border: 1px solid #8d63ff;
+  border-radius: 14px;
+  padding: 20px 24px;
+  color: #ffd889;
+  font-weight: 700;
+  font-size: 16px;
+  background: #070721;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  transition: border-color 0.2s;
+}
+
+.top-select:hover {
+  border-color: #b08aff;
+}
+
+.top-select-arrow {
+  font-size: 11px;
+  color: #8d63ff;
+  margin-left: 10px;
+  flex-shrink: 0;
+}
+
+/* ─── DROPDOWN MENU ─── */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: #0e1035;
+  border: 1px solid #7b6cff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(100, 60, 255, 0.35);
+  animation: dropIn 0.18s ease;
+}
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-item {
+  width: 100%;
+  padding: 18px 24px;
+  background: transparent;
+  border: none;
+  color: #c8c3f5;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  border-bottom: 1px solid rgba(123, 108, 255, 0.18);
+}
+
+.dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.dropdown-item:hover {
+  background: rgba(141, 99, 255, 0.15);
+  color: #fff;
+}
+
+.dropdown-item.selected {
+  background: rgba(141, 99, 255, 0.22);
+  color: #ffd889;
+}
+
+/* ─── CALC CARD ─── */
+.calc-card {
+  border: 1px solid #7b6cff;
+  border-radius: 18px;
+  padding: 16px;
+  background: rgba(20, 21, 51, 0.92);
+  box-shadow: 0 0 25px rgba(137, 80, 255, 0.2);
+}
+
+.gradient-title {
+  background: linear-gradient(90deg, #a8f7d2, #f4d69d, #b942ee);
+  color: #000;
+  text-align: center;
+  padding: 18px;
+  border-radius: 5px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+/* ─── INPUT ROWS ─── */
+.input-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-row label {
+  color: #cfd0dc;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.help {
+  display: inline-flex;
+  width: 19px;
+  height: 19px;
+  border: 2px solid #e8e8ef;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  margin-left: 4px;
+  cursor: default;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  background: #060720;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.input-wrap input,
+.input-row > input {
+  width: 100%;
+  background: #060720;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 7px;
+}
+
+.input-wrap input::placeholder {
+  color: #5f6176;
+  font-weight: 600;
+}
+
+.input-wrap button {
+  background: #121431;
+  color: white;
+  border: none;
+  width: 37px;
+  height: 28px;
+  border-radius: 20px;
+  margin-right: 6px;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.input-wrap button:hover {
+  background: #1e2050;
+}
+
+.input-wrap button:first-of-type {
+  color: #ff5fae;
+}
+
+.suffix {
+  background: linear-gradient(180deg, #c7f6c9, #e693df);
+  color: #050505;
+  padding: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* ─── SCENARIO BUTTONS ─── */
+.scenario-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.scenario {
+  border: none;
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-weight: 700;
+  background: #f4f4f4;
+  color: #000;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+.scenario.pink {
+  background: linear-gradient(90deg, #c9f3c2, #d15bd8);
+}
+
+.scenario.active {
+  box-shadow: 0 0 0 2px white;
+}
+
+/* ─── WIN SCENARIO RESULT BOX ─── */
+.result-box {
+  background: black;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.result-title {
+  background: linear-gradient(90deg, #86e4ef, #b847ee);
+  color: black;
+  text-align: center;
+  padding: 12px;
+  font-weight: 900;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 13px 16px;
+}
+
+.result-grid h4 {
+  color: #ffd889;
+  margin: 0 0 12px;
+}
+
+.result-grid p {
+  margin: 0;
+  color: white;
+}
+
+/* ─── COLOR UTILITIES ─── */
+.green {
+  color: #2ce465;
+  margin-left: 18px;
+}
+
+.red {
+  color: #ff244f;
+  margin-left: 18px;
+}
+
+.gold-text {
+  color: #ffd889;
+}
+
+/* ─── BLACK RESULT BAR ─── */
+.black-result {
+  background: #000;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+  border-radius: 4px;
+  color: #ffd889;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.black-result strong {
+  color: white;
+  font-size: 17px;
+}
+
+/* ─── SWITCH BUTTONS ─── */
+.switch-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.switch-buttons button {
+  background: linear-gradient(90deg, #b8f4cd, #cf61cf);
+  border: none;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+.switch-buttons button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+/* ─── 1ST PHASE POTENTIAL OUTCOMES ─── */
+.outcomes-card {
+  margin-top: 20px;
+  border: 1px solid #7b6cff;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(20, 21, 51, 0.92);
+  box-shadow: 0 0 25px rgba(137, 80, 255, 0.15);
+}
+
+.outcomes-title {
+  background: linear-gradient(90deg, #7dd9eb, #a855d4);
+  color: #000;
+  text-align: center;
+  padding: 14px 16px;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+/* ─── 2ND PHASE TITLE (cyan-to-purple matching screenshot) ─── */
+.outcomes-title-2nd {
+  background: linear-gradient(90deg, #5bc8e8, #7b3fbe);
+  color: #000;
+}
+
+.outcomes-table {
+  width: 100%;
+}
+
+/* Header row — LIVE Account | PROP Account */
+.outcomes-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #000;
+  border-bottom: 1px solid rgba(123, 108, 255, 0.2);
+}
+
+.outcomes-col-label {
+  padding: 13px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #ffd889;
+}
+
+.outcomes-col-label:first-child {
+  border-right: 1px solid rgba(123, 108, 255, 0.25);
+}
+
+/* Data rows */
+.outcomes-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid rgba(123, 108, 255, 0.12);
+  transition: background 0.15s;
+}
+
+.outcomes-row:last-child {
+  border-bottom: none;
+}
+
+.outcomes-row:hover {
+  background: rgba(141, 99, 255, 0.07);
+}
+
+.outcomes-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 18px;
+}
+
+.outcomes-cell:first-child {
+  border-right: 1px solid rgba(123, 108, 255, 0.2);
+}
+
+.oc-name {
+  color: #c8c3f5;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.oc-val {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.oc-val.green {
+  color: #2ce465;
+  margin-left: 0;
+}
+
+.oc-val.red {
+  color: #ff244f;
+  margin-left: 0;
+}
+
+/* ─── SPREAD BAR ─── */
+.spread-bar {
+  background: #3b2a7a;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  border-top: 1px solid rgba(123, 108, 255, 0.2);
+}
+
+/* ─── COST TO GET FUNDED BAR ─── */
+.cost-funded-bar {
+  background: #d4b483;
+  color: #1a1a1a;
+  text-align: center;
+  padding: 14px 18px;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+/* ─── TIPS RIGHT COLUMN ─── */
+.tips-right {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tips-card {
+  background: rgba(25, 27, 60, 0.9);
+  border-radius: 14px;
+  padding: 20px;
+  color: #cdd1ff;
+  line-height: 1.6;
+}
+
+.tips-card h2 {
+  margin-top: 0;
+  color: white;
+  font-size: 28px;
+}
+
+.why-card {
+  border: 1px solid rgba(141, 99, 255, 0.25);
+}
+
+.get-started-btn {
+  margin-top: 16px;
+  background: linear-gradient(90deg, #b8f4cd, #cf61cf);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.15s;
+  display: inline-block;
+}
+
+.get-started-btn:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .propcal-container {
+    grid-template-columns: 1fr;
+  }
+
+  .input-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .propcal-page {
+    padding: 60px 5%;
+  }
+}
+
+@media (max-width: 560px) {
+  .switch-buttons {
+    flex-direction: column;
+  }
+
+  .scenario-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .outcomes-cell {
+    padding: 11px 12px;
+  }
+}
