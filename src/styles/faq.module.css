@@ -2,7 +2,7 @@
 .section {
   width: 100%;
   padding: 80px 0 100px;
-  background: transparent;
+  background: #F5F7FA;
 }
 
 .container {
@@ -30,37 +30,31 @@
   letter-spacing: -0.5px;
 }
 
-/* "Any " and "We have Answers!" — plain white */
 .headingWhite {
-  color: #ffffff;
+  color: #08285C;
 }
 
-/* ── Per-character colors for "Questions?" — exact match to screenshot ── */
-/* Q = bright cyan/teal */
-.q1  { color: #22d3ee; }
-/* u = teal-green */
-.q2  { color: #34d399; }
-/* e = light green */
-.q3  { color: #6ee7b7; }
-/* s = soft teal */
-.q4  { color: #5eead4; }
-/* t = lavender */
-.q5  { color: #a5b4fc; }
-/* i = medium purple */
-.q6  { color: #a78bfa; }
-/* o = violet */
-.q7  { color: #c084fc; }
-/* n = pink-violet */
-.q8  { color: #e879f9; }
-/* s = hot pink */
-.q9  { color: #f472b6; }
-/* ? = rose pink */
-.q10 { color: #fb7185; }
+/* ── "Questions?" letters ── */
+.q1,
+.q2,
+.q3,
+.q4,
+.q5 {
+  color: #1E8A8F;
+}
+
+.q6,
+.q7,
+.q8,
+.q9,
+.q10 {
+  color: #08285C;
+}
 
 /* ─── Subtext ─── */
 .subtext {
   font-size: 0.97rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(8, 40, 92, 0.68);
   margin: 0 0 32px;
   line-height: 1.5;
 }
@@ -77,20 +71,21 @@
   text-align: center;
   padding: 13px 28px;
   border-radius: 100px;
-  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border: 1.5px solid rgba(8, 40, 92, 0.35);
   background: transparent;
-  color: #ffffff;
+  color: #08285C;
   font-size: 0.95rem;
   font-weight: 600;
   text-decoration: none;
   width: fit-content;
   min-width: 180px;
-  transition: border-color 0.2s, background 0.2s;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
 }
 
 .btn:hover {
-  border-color: rgba(255, 255, 255, 0.65);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: #1E8A8F;
+  background: rgba(30, 138, 143, 0.08);
+  color: #1E8A8F;
 }
 
 /* ─── Right column: accordion ─── */
@@ -99,6 +94,11 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
+  background: #ffffff;
+  border: 1px solid rgba(8, 40, 92, 0.12);
+  border-radius: 18px;
+  padding: 8px 28px;
+  box-shadow: 0 10px 30px rgba(8, 40, 92, 0.08);
 }
 
 /* ─── Each FAQ item ─── */
@@ -124,26 +124,25 @@
 .questionText {
   font-size: 1.08rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #08285C;
   line-height: 1.4;
   flex: 1;
   transition: color 0.2s;
 }
 
-/* Open question → golden amber, exact match to screenshot */
 .questionActive {
-  color: #f59e0b;
+  color: #1E8A8F;
 }
 
 .chevron {
   flex-shrink: 0;
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(8, 40, 92, 0.45);
   margin-top: 2px;
   transition: color 0.2s;
 }
 
 .chevronActive {
-  color: #f59e0b;
+  color: #1E8A8F;
 }
 
 /* ─── Answer panel ─── */
@@ -154,27 +153,27 @@
 
 .answer p {
   font-size: 0.97rem;
-  color: rgba(255, 255, 255, 0.62);
+  color: rgba(8, 40, 92, 0.72);
   line-height: 1.75;
   margin: 0;
 }
 
-/* Blue link inside answer */
+/* Link inside answer */
 .answerLink {
-  color: #60a5fa;
+  color: #1E8A8F;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .answerLink:hover {
-  color: #93c5fd;
+  color: #08285C;
 }
 
 /* ─── Divider ─── */
 .divider {
   width: 100%;
   height: 1px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(8, 40, 92, 0.12);
 }
 
 /* ─── Slide-down animation ─── */
@@ -205,6 +204,10 @@
   .heading {
     font-size: 2.4rem;
   }
+
+  .rightCol {
+    width: 100%;
+  }
 }
 
 @media (max-width: 480px) {
@@ -214,5 +217,9 @@
 
   .questionText {
     font-size: 1rem;
+  }
+
+  .rightCol {
+    padding: 6px 20px;
   }
 }

@@ -4,11 +4,11 @@
 .license-page {
   width: 100%;
   min-height: 100vh;
-  background: #060c1e;
+  background: #F5F7FA;
   position: relative;
   overflow: hidden;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  padding-top: 80px; /* navbar offset */
+  padding-top: 80px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -33,8 +33,8 @@
 .lhex-1 {
   width: 120px;
   height: 120px;
-  background: rgba(15, 25, 60, 0.7);
-  border: 1px solid rgba(255,255,255,0.05);
+  background: rgba(8, 40, 92, 0.08);
+  border: 1px solid rgba(30, 138, 143, 0.15);
   left: 2%;
   top: 10%;
 }
@@ -42,7 +42,7 @@
 .lhex-2 {
   width: 80px;
   height: 80px;
-  background: rgba(12, 20, 50, 0.6);
+  background: rgba(8, 40, 92, 0.06);
   left: 0%;
   top: 45%;
 }
@@ -50,7 +50,7 @@
 .lhex-3 {
   width: 100px;
   height: 100px;
-  background: rgba(15, 25, 60, 0.65);
+  background: rgba(30, 138, 143, 0.08);
   left: 8%;
   bottom: 10%;
 }
@@ -58,7 +58,7 @@
 .lhex-4 {
   width: 70px;
   height: 70px;
-  background: rgba(15, 22, 55, 0.5);
+  background: rgba(8, 40, 92, 0.06);
   right: 1%;
   top: 50%;
 }
@@ -73,7 +73,7 @@
 .lblob-1 {
   width: 220px;
   height: 150px;
-  background: #0b1535;
+  background: rgba(8, 40, 92, 0.08);
   left: 0;
   top: 0;
   border-radius: 60% 40% 50% 50% / 40% 60% 40% 60%;
@@ -83,21 +83,21 @@
 .lblob-2 {
   width: 160px;
   height: 200px;
-  background: #0d1840;
+  background: #1E8A8F;
   left: 5%;
   bottom: 0;
   border-radius: 45% 55% 60% 40% / 55% 45% 55% 45%;
-  opacity: 0.85;
+  opacity: 0.10;
 }
 
 .lblob-3 {
   width: 140px;
   height: 140px;
-  background: #0c1638;
+  background: rgba(8, 40, 92, 0.08);
   right: 0;
   bottom: 20%;
   border-radius: 50%;
-  opacity: 0.8;
+  opacity: 0.75;
 }
 
 /* ── Dots ── */
@@ -106,52 +106,52 @@
   border-radius: 50%;
 }
 
-/* large blue dot */
+/* teal dot */
 .ldot-1 {
   width: 14px;
   height: 14px;
-  background: #2060ff;
+  background: #1E8A8F;
   left: 38%;
   top: 22%;
-  opacity: 0.9;
-  box-shadow: 0 0 10px rgba(32, 96, 255, 0.5);
+  opacity: 0.5;
+  box-shadow: 0 0 10px rgba(30, 138, 143, 0.25);
 }
 
-/* large purple/teal dot */
+/* navy dot */
 .ldot-2 {
   width: 22px;
   height: 22px;
-  background: #3b5bff;
+  background: #08285C;
   left: 43%;
   top: 40%;
-  opacity: 0.85;
-  box-shadow: 0 0 14px rgba(59, 91, 255, 0.45);
+  opacity: 0.2;
+  box-shadow: 0 0 14px rgba(8, 40, 92, 0.2);
 }
 
-/* small blue dot */
+/* gold small dot */
 .ldot-3 {
   width: 8px;
   height: 8px;
-  background: #4a7fff;
+  background: #D4AF37;
   left: 55%;
   top: 18%;
-  opacity: 0.7;
+  opacity: 0.5;
 }
 
-/* small pink dot */
+/* gold accent */
 .ldot-4 {
   width: 10px;
   height: 10px;
-  background: #e040fb;
+  background: #D4AF37;
   left: 30%;
   top: 17%;
-  opacity: 0.5;
+  opacity: 0.4;
 }
 
 .ldot-5 {
   width: 6px;
   height: 6px;
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(8, 40, 92, 0.15);
   left: 48%;
   top: 30%;
 }
@@ -159,7 +159,7 @@
 /* ── Geo shapes ── */
 .lgeo {
   position: absolute;
-  border: 1.5px solid rgba(255, 255, 255, 0.12);
+  border: 1.5px solid rgba(8, 40, 92, 0.12);
 }
 
 .lgeo-1 {
@@ -168,7 +168,7 @@
   left: 50%;
   top: 16%;
   transform: rotate(45deg);
-  border-color: rgba(220, 80, 60, 0.55);
+  border-color: rgba(212, 175, 55, 0.4);
 }
 
 .lgeo-2 {
@@ -177,7 +177,7 @@
   left: 36%;
   top: 35%;
   transform: rotate(45deg);
-  border-color: rgba(255, 255, 255, 0.15);
+  border-color: rgba(30, 138, 143, 0.2);
 }
 
 /* Dot grid */
@@ -186,7 +186,7 @@
   inset: 0;
   background-image: radial-gradient(
     circle,
-    rgba(255, 255, 255, 0.06) 1px,
+    rgba(8, 40, 92, 0.06) 1px,
     transparent 1px
   );
   background-size: 50px 50px;
@@ -194,7 +194,7 @@
 }
 
 /* ═══════════════════════════════════════
-   TAB BUTTONS — top right
+   TAB BUTTONS
 ═══════════════════════════════════════ */
 .license-tabs {
   position: relative;
@@ -213,29 +213,38 @@
   font-weight: 600;
   cursor: pointer;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  background: rgba(30, 40, 80, 0.6);
-  color: rgba(255, 255, 255, 0.5);
+  background: rgba(8, 40, 92, 0.08);
+  color: rgba(8, 40, 92, 0.55);
   transition: all 0.25s ease;
   letter-spacing: 0.1px;
 }
 
 .ltab-btn:hover {
-  color: #fff;
-  background: rgba(40, 55, 100, 0.8);
+  color: #08285C;
+  background: rgba(30, 138, 143, 0.12);
 }
 
-/* Active — yellow-green gradient (Re-assign) */
+/* Active Buttons */
 .ltab-active-yellow {
-  background: linear-gradient(120deg, #d4f56a, #b8e060, #c8d85a) !important;
-  color: #1a2a00 !important;
-  box-shadow: 0 4px 18px rgba(180, 220, 60, 0.3);
+  background: linear-gradient(
+    120deg,
+    #1E8A8F,
+    #4fc3c7,
+    #D4AF37
+  ) !important;
+  color: #08285C !important;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.25);
 }
 
-/* Active — pink-purple gradient (View Licenses) */
 .ltab-active-pink {
-  background: linear-gradient(120deg, #e8b4f8, #c878e8, #d4a0f0) !important;
-  color: #2a0040 !important;
-  box-shadow: 0 4px 18px rgba(200, 120, 240, 0.3);
+  background: linear-gradient(
+    120deg,
+    #08285C,
+    #1E8A8F,
+    #D4AF37
+  ) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 18px rgba(30, 138, 143, 0.25);
 }
 
 /* ═══════════════════════════════════════
@@ -257,7 +266,6 @@
 }
 
 /* ── Left image col ── */
-/* ── Left image col ── */
 .license-image-col {
   display: flex;
   align-items: center;
@@ -267,29 +275,29 @@
 
 .license-3d-img {
   width: 100%;
-  max-width: 560px; /* ← increased from 420px */
+  max-width: 560px;
   height: auto;
   object-fit: contain;
-  filter: drop-shadow(0 20px 40px rgba(80, 60, 200, 0.25));
+  filter: drop-shadow(0 20px 40px rgba(8, 40, 92, 0.12));
 }
 
 /* ── Right form card ── */
 .license-card {
-  background: rgba(8, 14, 36, 0.82);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: #ffffff;
+  border: 1px solid rgba(30, 138, 143, 0.2);
   border-radius: 20px;
   padding: 52px 52px 56px;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.03),
-    0 24px 70px rgba(0, 0, 0, 0.5);
+    0 0 0 1px rgba(8, 40, 92, 0.04),
+    0 24px 70px rgba(8, 40, 92, 0.10);
   box-sizing: border-box;
 }
 
 .license-card-title {
   margin: 0 0 14px;
-  color: #ffffff;
+  color: #08285C;
   font-size: 38px;
   font-weight: 800;
   text-align: center;
@@ -299,7 +307,7 @@
 
 .license-card-subtitle {
   margin: 0 0 24px;
-  color: rgba(255, 255, 255, 0.38);
+  color: rgba(8, 40, 92, 0.5);
   font-size: 15px;
   font-weight: 400;
   text-align: center;
@@ -315,7 +323,7 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(100, 120, 255, 0.4),
+    rgba(30, 138, 143, 0.4),
     transparent
   );
   margin-bottom: 30px;
@@ -334,10 +342,10 @@
 
 .license-input {
   width: 100%;
-  background: rgba(16, 24, 54, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #F5F7FA;
+  border: 1px solid rgba(8, 40, 92, 0.15);
   border-radius: 10px;
-  color: rgba(255, 255, 255, 0.75);
+  color: #08285C;
   font-size: 15px;
   font-weight: 400;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
@@ -349,12 +357,13 @@
 }
 
 .license-input::placeholder {
-  color: rgba(255, 255, 255, 0.3);
+  color: rgba(8, 40, 92, 0.35);
 }
 
 .license-input:focus {
-  border-color: rgba(100, 140, 255, 0.45);
-  background: rgba(20, 30, 65, 0.9);
+  border-color: #1E8A8F;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(30, 138, 143, 0.1);
 }
 
 /* ── Submit button ── */
@@ -364,14 +373,8 @@
   height: 56px;
   border: none;
   border-radius: 50px;
-  background: linear-gradient(
-    110deg,
-    #d4f56a 0%,
-    #e8b060 40%,
-    #d878e8 80%,
-    #c060f0 100%
-  );
-  color: #1a1a00;
+  background: #08285C;
+  color: #ffffff;
   font-size: 16px;
   font-weight: 700;
   cursor: pointer;
@@ -380,12 +383,13 @@
   justify-content: center;
   gap: 10px;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  transition: opacity 0.2s, transform 0.15s;
-  box-shadow: 0 6px 24px rgba(180, 120, 220, 0.3);
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 6px 24px rgba(8, 40, 92, 0.25);
 }
 
 .license-submit-btn:hover {
-  opacity: 0.9;
+  background: #1E8A8F;
+  box-shadow: 0 6px 24px rgba(30, 138, 143, 0.3);
   transform: scale(1.02);
 }
 

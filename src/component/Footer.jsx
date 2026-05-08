@@ -10,64 +10,61 @@ const FOOTER_LINKS = [
 ];
 
 export default function Footer() {
+  const year = new Date().getFullYear();
+
   return (
     <footer className="footer">
 
-      {/* ── Telegram CTA Banner ── */}
       <div className="footer-telegram-wrap">
         <div className="footer-telegram-banner">
 
-          {/* 3D phone image — overflows top */}
           <div className="footer-telegram-img-wrap">
             <Image
               src="/images/home/tele.png"
-              alt="Telegram"
+              alt="Forexacore Telegram"
               width={260}
               height={240}
               className="footer-telegram-img"
             />
           </div>
 
-          {/* Text */}
           <p className="footer-telegram-text">
-            Join our Telegram Channel for more trading
-            <br />
-            solutions and exclusive deals!
+            Join the Forexacore Telegram Channel for more trading solutions and exclusive deals!
           </p>
 
-          {/* Gradient button */}
-          <a
-            href="https://t.me/propea"
+          <Link
+            href="https://t.me/forexacore"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-telegram-btn"
           >
             Join Now
-          </a>
+          </Link>
 
         </div>
       </div>
 
-      {/* ── Bottom: Logo + Tagline + Links ── */}
       <div className="footer-inner">
-
         <div className="footer-brand">
+
           <div className="footer-logo">
             <div className="footer-logo-icon">
               <Image
-                src="/images/logo.png"
-                alt="PropEA Logo"
+                src="/images/footer.png"
+                alt="Forexacore Logo"
                 width={80}
-                height={70}
+                height={80}
               />
             </div>
-            <span className="footer-logo-text">PropEA</span>
+            <span className="footer-logo-text">Forexacore</span>
           </div>
 
           <p className="footer-tagline">
-            The only proven method in the market to pass prop challenges
-            and succeed in funded accounts after passing without speculation.
+            Forexacore provides advanced trading solutions designed to help
+            traders pass prop firm challenges and succeed in funded accounts
+            with smart risk management and automation.
           </p>
+
         </div>
 
         <nav className="footer-links" aria-label="Footer navigation">
@@ -77,8 +74,12 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
-
       </div>
+
+      <div className="footer-bottom">
+        {year} Forexacore. All rights reserved.
+      </div>
+
     </footer>
   );
 }

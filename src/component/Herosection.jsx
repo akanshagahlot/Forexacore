@@ -8,7 +8,7 @@ const ROTATING_WORDS = [
   "Fully Automated!",
   "Without Risky Speculation!",
   "With Smart Risk Management!",
-  "With PropEA Today!",
+  "With Forexacore Today!",
 ];
 
 export default function HeroSection() {
@@ -49,22 +49,22 @@ export default function HeroSection() {
             Prop Challenges?
           </h1>
 
-          {/* Animated typing line */}
           <div className="hero-animated-line">
             <span className="hero-animated-text">{displayed}</span>
             <span className="hero-cursor">|</span>
           </div>
 
           <p className="hero-description">
-            PropEA's primary focus is the protection of your funds. So, it will
-            either pass your challenge OR recover your challenge cost, so you
-            don't have to pay for your next trials.
+            Forexacore&apos;s primary focus is the protection of your funds. So,
+            it will either pass your challenge OR recover your challenge cost,
+            so you don&apos;t have to pay for your next trials.
           </p>
 
           <div className="hero-buttons">
             <Link href="/pricing" className="btn-primary">
               Get it Now!
             </Link>
+
             <Link href="#how-it-works" className="btn-outline">
               Learn More
             </Link>
@@ -74,15 +74,25 @@ export default function HeroSection() {
         {/* ── Right: Image ── */}
         <div
           className="hero-diagram"
-          style={{ border: "none", background: "transparent", outline: "none", boxShadow: "none" }}
+          style={{
+            border: "none",
+            background: "transparent",
+            outline: "none",
+            boxShadow: "none",
+          }}
         >
           <Image
             src="/images/home/hero.png"
-            alt="PropEA MetaTrader cycle diagram — Trade flowing through MetaTrader 4 and MetaTrader 5"
+            alt="Forexacore MetaTrader cycle diagram — Trade flowing through MetaTrader 4 and MetaTrader 5"
             width={600}
             height={600}
             priority
-            style={{ border: "none", outline: "none", boxShadow: "none", display: "block" }}
+            style={{
+              border: "none",
+              outline: "none",
+              boxShadow: "none",
+              display: "block",
+            }}
           />
         </div>
 

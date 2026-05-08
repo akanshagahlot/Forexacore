@@ -1,8 +1,10 @@
+/* ─── Prof Review Section ─── */
+
 .prof-review {
   width: 100%;
   min-height: 645px;
-  background-color: #080b1a;
-  color: #ffffff;
+  background-color: #F5F7FA;              /* light gray background */
+  color: #08285C;                          /* primary navy text */
   font-family: "Segoe UI", sans-serif;
   overflow: hidden;
   position: relative;
@@ -14,8 +16,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 75% 50%, rgba(122, 64, 255, 0.18), transparent 36%),
-    radial-gradient(circle at 24% 60%, rgba(34, 105, 255, 0.12), transparent 38%);
+    radial-gradient(circle at 75% 50%, rgba(30, 138, 143, 0.1), transparent 36%),
+    radial-gradient(circle at 24% 60%, rgba(8, 40, 92, 0.07), transparent 38%);
   pointer-events: none;
 }
 
@@ -26,10 +28,12 @@
   font-weight: 800;
   margin: 0 0 52px;
   letter-spacing: -1px;
+  color: #08285C;                          /* primary navy heading */
   position: relative;
   z-index: 2;
 }
 
+/* ─── Video Grid ─── */
 .video-row {
   width: 82%;
   margin: 0 auto;
@@ -42,21 +46,29 @@
 
 .video-card {
   height: 362px;
-  border: 1.5px solid #7fefff;
+  border: 1.5px solid rgba(8, 40, 92, 0.18); /* subtle navy border */
   border-radius: 10px;
-  background: rgba(7, 12, 40, 0.75);
+  background: #ffffff;                     /* white card */
+  box-shadow: 0 2px 16px rgba(8, 40, 92, 0.07);
   padding: 19px;
   position: relative;
   display: block;
   text-decoration: none;
   overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.video-card:hover {
+  border-color: #1E8A8F;                  /* teal border on hover */
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(30, 138, 143, 0.15);
 }
 
 .video-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  background: #242424;
+  background: #e8ecf1;
   display: block;
 }
 
@@ -64,7 +76,7 @@
   width: 68px;
   height: 48px;
   border-radius: 14px;
-  background: #ff0000;
+  background: #08285C;                     /* solid navy play button */
   color: #ffffff;
   font-size: 28px;
   display: flex;
@@ -75,13 +87,19 @@
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  font-weight: 800;
+  transition: background 0.22s ease;
 }
 
-/* Telegram bottom bar */
+.video-card:hover .play-btn {
+  background: #1E8A8F;                     /* teal play button on card hover */
+}
+
+/* ─── Telegram Bottom Bar ─── */
 .telegram-bar {
   height: 62px;
   margin-top: 80px;
-  background: #071052;
+  background: #08285C;                     /* primary navy bar */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -94,25 +112,33 @@
 .telegram-bar p {
   margin: 0;
   font-size: 20px;
+  color: #ffffff;
 }
 
 .telegram-icon {
   font-size: 44px;
-  color: #1ba7ff;
+  color: #1E8A8F;                          /* teal telegram icon */
   line-height: 1;
 }
 
 .telegram-bar button {
   border: none;
   border-radius: 22px;
-  background: linear-gradient(90deg, #34b7ff, #8b5cff);
-  color: #ffffff;
+  background: #ffffff;                     /* white button on navy bar */
+  color: #08285C;                          /* navy text */
   font-size: 20px;
   font-weight: 800;
   padding: 8px 22px;
   cursor: pointer;
+  transition: background 0.22s ease, color 0.22s ease;
 }
 
+.telegram-bar button:hover {
+  background: #1E8A8F;                     /* hover → teal */
+  color: #ffffff;
+}
+
+/* ─── Responsive ─── */
 @media (max-width: 1100px) {
   .video-row {
     width: 90%;

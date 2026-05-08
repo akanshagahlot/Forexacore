@@ -3,9 +3,15 @@ import "../styles/pricing.css";
 
 const CheckIcon = () => (
   <span className="check-icon">
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-      <circle cx="9" cy="9" r="9" fill="#C9A84C" fillOpacity="0.25" />
-      <path d="M5 9.5L7.5 12L13 6.5" stroke="#C9A84C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+      <circle cx="13" cy="13" r="13" fill="#1E8A8F" />
+      <path
+        d="M7 13.5l4 4 8-8"
+        stroke="#ffffff"
+        strokeWidth="2.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   </span>
 );
@@ -119,21 +125,19 @@ const rows = [
 export default function Pricing() {
   return (
     <div className="pricing-page">
-      {/* Stars background dots */}
       <div className="pricing-bg-dots" aria-hidden="true" />
 
       <div className="pricing-container">
-        {/* Header */}
-        <br></br>
-        <br></br>
+        <br />
+        <br />
+        <br />
         <div className="pricing-header">
           <h1 className="pricing-title">A Plan for Every Budget</h1>
           <p className="pricing-subtitle">
-            Are you in Prop trading for a quick ride or for the long term? Choose a plan that suits your strategy and budget.
+            Are you in Forexacore for a quick ride or for the long term? Choose a plan that suits your strategy and budget.
           </p>
         </div>
 
-        {/* Table */}
         <div className="pricing-table-wrapper">
           <table className="pricing-table">
             <thead>
@@ -151,7 +155,10 @@ export default function Pricing() {
             </thead>
             <tbody>
               {rows.map((row, ri) => (
-                <tr key={ri} className={`pricing-row${ri === rows.length - 1 ? " pricing-row--price" : ""}`}>
+                <tr
+                  key={ri}
+                  className={`pricing-row${ri === rows.length - 1 ? " pricing-row--price" : ""}`}
+                >
                   <td className="td-label">
                     {row.label}
                     {row.info && <InfoIcon />}
@@ -171,8 +178,13 @@ export default function Pricing() {
               <tr>
                 <td />
                 {plans.map((plan) => (
-                  <td key={plan.name} className={`td-cta${plan.highlight ? " td-cta--highlight" : ""}`}>
-                    <button className={`get-started-btn${plan.highlight ? " get-started-btn--highlight" : ""}`}>
+                  <td
+                    key={plan.name}
+                    className={`td-cta${plan.highlight ? " td-cta--highlight" : ""}`}
+                  >
+                    <button
+                      className={`get-started-btn${plan.highlight ? " get-started-btn--highlight" : ""}`}
+                    >
                       Get Started
                     </button>
                   </td>

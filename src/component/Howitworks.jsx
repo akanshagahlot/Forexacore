@@ -4,9 +4,9 @@ import Link from "next/link";
 import "../styles/howitworks.css";
 
 const CHECKLIST = [
-  "Pass the verification or recover your prop challenge cost",
-  "Eliminate Market Risk",
-  "Fully Automated",
+  "Pass the verification or recover your prop challenge cost with funded trading plans",
+  "Eliminate Market Risk with prop firms with no time limit",
+  "Fully Automated prop firm ea",
 ];
 
 const CheckIcon = () => (
@@ -36,7 +36,7 @@ export default function HowItWorks() {
         <div className="hiw-image-wrap">
           <Image
             src="/images/home/work.png"
-            alt="PropEA hedging strategy diagram showing BUY 0.5 lots on PROP account and SELL 5 lots on REAL account connected via Instant Execution, with Stop Loss and Take Profit levels"
+            alt="Forexacore best prop firms forex hedging strategy diagram showing BUY 0.5 lots on PROP account and SELL 5 lots on REAL account connected via prop firm instant funding, with Stop Loss and Take Profit levels"
             width={600}
             height={520}
             className="hiw-diagram-img"
@@ -50,14 +50,16 @@ export default function HowItWorks() {
 
           <div className="hiw-body-text">
             <p>
-              Unlike speculative EAs that overpromise and underdeliver, PropEA
-              puts risk management first.
+              Unlike speculative EAs that overpromise and underdeliver,
+              Forexacore — one of the best instant funding prop firms — puts
+              risk management first.
             </p>
+
             <p>
-              Our EA is based on a well-calculated hedging strategy that is
-              configured to ensure your money is protected against unpredictable
-              market conditions. Eventually, it will either pass the challenge or
-              recover your challenge cost.
+              Forexacore is a funded forex prop firm based on a well-calculated
+              hedging strategy configured to help protect your money against
+              unpredictable market conditions. Eventually, it will either pass
+              the free prop firm challenge or recover your challenge cost.
             </p>
           </div>
 
@@ -71,7 +73,7 @@ export default function HowItWorks() {
           </ul>
 
           <Link href="/pricing" className="hiw-cta-btn">
-            Buy PropEA
+            Buy Forexacore
           </Link>
         </div>
 

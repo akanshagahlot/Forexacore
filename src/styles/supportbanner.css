@@ -1,91 +1,239 @@
-.support-banner {
+/* ─── Section ─── */
+.section {
   width: 100%;
-  height: 294px;
-   background: #030719;
+  min-height: 100vh;
+  padding: 100px 0;
+  background: #F5F7FA;
   position: relative;
   overflow: hidden;
-  font-family: "Inter", "Segoe UI", Arial, sans-serif;
 }
 
-.support-banner::before {
-  content: "";
+.section::before {
+  content: '';
   position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 63% 30%, rgba(255, 255, 255, 0.08), transparent 5%),
-    radial-gradient(circle at 18% 56%, rgba(255, 255, 255, 0.08), transparent 2px),
-    radial-gradient(circle at 37% 8%, rgba(255, 255, 255, 0.1), transparent 2px),
-    radial-gradient(circle at 64% 15%, rgba(255, 255, 255, 0.12), transparent 2px),
-    radial-gradient(circle at 96% 24%, rgba(255, 255, 255, 0.1), transparent 2px),
-    radial-gradient(circle at 58% 48%, rgba(120, 100, 255, 0.12), transparent 13%),
-    #070a24;
+  top: -80px;
+  left: -120px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(30, 138, 143, 0.10) 0%, transparent 70%);
+  pointer-events: none;
 }
 
-.support-banner::after {
-  content: "";
+.section::after {
+  content: '';
   position: absolute;
-  inset: 0;
-  opacity: 0.55;
-  background-image:
-    radial-gradient(ellipse at center, transparent 69%, rgba(80, 90, 180, 0.45) 70%, transparent 70.5%),
-    radial-gradient(ellipse at center, transparent 72%, rgba(80, 90, 180, 0.35) 73%, transparent 73.5%);
-  background-size: 700px 420px, 950px 560px;
-  background-position: center -70px, center -105px;
-  background-repeat: no-repeat;
+  bottom: -60px;
+  right: 0;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(8, 40, 92, 0.08) 0%, transparent 70%);
+  pointer-events: none;
 }
 
-.support-banner-overlay {
+/* ─── Container ─── */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: flex;
+  align-items: stretch;
+  gap: 0;
   position: relative;
+  z-index: 1;
+}
+
+/* ─── Left column ─── */
+.leftCol {
+  flex: 0 0 520px;
+  min-width: 0;
   z-index: 2;
-  height: 100%;
+}
+
+/* ─── Heading ─── */
+.heading {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: #08285C;
+  line-height: 1.1;
+  margin: 0 0 28px;
+  letter-spacing: -0.5px;
+}
+
+.brandName {
+  color: #08285C;
+  position: relative;
+  display: inline-block;
+}
+
+.brandName::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #1E8A8F, #08285C);
+}
+
+/* ─── Body text ─── */
+.bodyText {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  gap: 0;
+  margin-bottom: 40px;
 }
 
-.support-banner-overlay h1 {
-  margin: 0 0 14px;
-  color: #ffffff;
-  font-size: 40px;
-  line-height: 1;
-  font-weight: 800;
-  text-shadow: 3px 3px 0 rgba(255, 188, 69, 0.35);
+.bodyText p {
+  font-size: 1rem;
+  color: rgba(8, 40, 92, 0.72);
+  line-height: 1.75;
+  margin: 0;
 }
 
-.support-breadcrumb {
+/* ─── Button group ─── */
+.btnGroup {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnSolid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 36px;
+  border-radius: 100px;
+  background: #08285C;
   color: #ffffff;
-  font-size: 21px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.btnSolid:hover {
+  background: #1E8A8F;
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border-radius: 100px;
+  background: transparent;
+  color: #08285C;
+  font-size: 1rem;
   font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid rgba(8, 40, 92, 0.35);
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+  white-space: nowrap;
 }
 
-.support-breadcrumb a {
-  color: #ffffff;
-  text-decoration: underline;
+.btnOutline:hover {
+  border-color: #1E8A8F;
+  background: rgba(30, 138, 143, 0.08);
+  color: #1E8A8F;
 }
 
-.support-breadcrumb span {
-  color: #ffffff;
+/* ─── Right column ─── */
+.rightCol {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-end;
+  margin-right: -60px;
 }
 
-.support-breadcrumb p {
-  margin: 0;
-  color: #ffffff;
+.glowBg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 70% at 50% 50%,
+    rgba(30, 138, 143, 0.12) 0%,
+    rgba(8, 40, 92, 0.06) 40%,
+    transparent 55%
+  );
+  pointer-events: none;
+  border-radius: 30%;
 }
 
-@media (max-width: 576px) {
-  .support-banner {
-    height: 240px;
+.illustration {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 20px 60px rgba(8, 40, 92, 0.15));
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .leftCol {
+    flex: 0 0 420px;
   }
 
-  .support-banner-overlay h1 {
-    font-size: 34px;
+  .heading {
+    font-size: 2.8rem;
   }
 
-  .support-breadcrumb {
-    font-size: 18px;
+  .illustration {
+    max-width: 550px;
+  }
+}
+
+@media (max-width: 860px) {
+  .container {
+    flex-direction: column-reverse;
+    gap: 40px;
+    padding: 0 32px;
+  }
+
+  .rightCol {
+    margin-right: 0;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .leftCol {
+    flex: none;
+    width: 100%;
+  }
+
+  .illustration {
+    max-width: 420px;
+  }
+
+  .heading {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .btnGroup {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

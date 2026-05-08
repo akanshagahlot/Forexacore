@@ -16,46 +16,34 @@ const AffiliateBenefits = () => {
     <section className="affiliate-benefits-section">
       <div className="affiliate-benefits-container">
         <div className="benefit-cards">
+
           <div className="benefit-card">
-            <img src="images/art/sale.png" alt="Sale" />
-            <h3>
-              Don’t Miss
-              <br />a Sale
-            </h3>
+            <img src="images/art/sale.png" alt="Best prop firms forex sale" />
+            <h3>Don't Miss a Sale</h3>
             <p>
-              An extended cookie duration of
-              <br />
-              90 days
+              Promote one of the best prop firms forex traders search for with
+              an extended cookie duration of 90 days
             </p>
           </div>
 
           <div className="benefit-card">
-            <img src="images/art/payout.png" alt="Quick Payouts" />
-            <h3>
-              Quick
-              <br />
-              Payouts
-            </h3>
+            <img src="images/art/payout.png" alt="Quick Forexacore payouts" />
+            <h3>Quick Payouts</h3>
             <p>
-              Withdraw your commissions anytime
-              <br />
-              without limitations
+              Withdraw your Forexacore commissions anytime from funded trading
+              plans without limitations
             </p>
           </div>
 
           <div className="benefit-card">
-            <img src="images/art/transparent.png" alt="Transparent" />
-            <h3>
-              Fully
-              <br />
-              Transparent
-            </h3>
+            <img src="images/art/transparent.png" alt="Transparent forex prop firm pricing" />
+            <h3>Fully Transparent</h3>
             <p>
-              Track your sales & commissions on our
-              <br />
-              affiliate portal
+              Track Forexacore pricing, forex prop firm pricing, sales &
+              commissions on our affiliate portal
             </p>
           </div>
+
         </div>
 
         <div className="earning-card">
@@ -70,9 +58,7 @@ const AffiliateBenefits = () => {
             </div>
 
             <div className="earning-text">
-              Potential
-              <br />
-              Earnings *
+              Potential<br />Earnings *
             </div>
           </div>
 
@@ -88,18 +74,23 @@ const AffiliateBenefits = () => {
           </div>
 
           <div className="earning-content">
-            <h3>Sharing Success with Our Partners</h3>
-
+            <h3>Sharing Success with Forexacore Partners</h3>
             <p>
               Drag the bar to see how your potential income grows through
-              successful referrals. Join us and benefit from our lucrative
-              commissions.
+              successful Forexacore referrals. Join us and promote a funded forex
+              prop firm built for traders looking for forex prop trading firms,
+              prop firms with no time limit, instant funded prop firms, and
+              prop firm instant funding options.
             </p>
-
+            <p>
+              Forexacore also attracts traders comparing ftmo prop firm,
+              tff prop firm, best instant funding prop firms, free prop firm
+              challenge offers, prop firm ea support, funded trading plans,
+              and transparent forexacore pricing.
+            </p>
             <button type="button">Get Started</button>
-
             <span className="earning-note">
-              Based on 20% revenue share & Advanced Plan pricing
+              Based on 20% revenue share & Forexacore Advanced Plan pricing
             </span>
           </div>
         </div>
@@ -107,7 +98,10 @@ const AffiliateBenefits = () => {
 
       <div className="telegram-strip">
         <span className="telegram-plane">✈</span>
-        <strong>Join us on Telegram for updates and special offers!</strong>
+        <strong>
+          Join Forexacore on Telegram for updates, free prop firm challenge news,
+          special offers, and instant funding updates!
+        </strong>
         <button type="button">Join Now!</button>
       </div>
     </section>

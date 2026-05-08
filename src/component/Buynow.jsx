@@ -34,6 +34,7 @@ export default function BuyNow() {
     promoCode: "",
     agreed: false,
   });
+
   const [promoApplied, setPromoApplied] = useState(false);
 
   const handleChange = (e) => {
@@ -52,7 +53,7 @@ export default function BuyNow() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("Form submitted:", formData);
+    console.log("Forexacore Form submitted:", formData);
   };
 
   return (
@@ -62,13 +63,12 @@ export default function BuyNow() {
       <div className="buynow-bg">
         <Image
           src="/images/buynow/back.png"
-          alt="Background"
+          alt="Forexacore forex prop firm pricing background"
           fill
           className="buynow-bg-img"
           priority
           quality={90}
         />
-        {/* Dark overlay so form stays readable */}
         <div className="buynow-bg-overlay" />
       </div>
 
@@ -83,7 +83,7 @@ export default function BuyNow() {
         <div className="buynow-illustration">
           <Image
             src="/images/buynow/main.png"
-            alt="PropEA Illustration"
+            alt="Forexacore funded forex prop firm illustration"
             width={520}
             height={520}
             className="illustration-img"
@@ -93,8 +93,14 @@ export default function BuyNow() {
 
         {/* Right form card */}
         <div className="buynow-card">
-          <h1 className="buynow-title">Buy Now</h1>
-          <p className="buynow-subtitle">Select your preferred PropEA Plan</p>
+
+          <h1 className="buynow-title">
+            Buy Forexacore Funded Trading Plans
+          </h1>
+
+          <p className="buynow-subtitle">
+            Select your preferred Forexacore plan — one of the best prop firms forex traders trust
+          </p>
 
           <form className="buynow-form" onSubmit={handleSubmit}>
 
@@ -127,10 +133,14 @@ export default function BuyNow() {
                 name="country"
                 value={formData.country}
                 onChange={handleChange}
-                className={`form-input form-select ${!formData.country ? "placeholder-active" : ""}`}
+                className={`form-input form-select ${
+                  !formData.country ? "placeholder-active" : ""
+                }`}
                 required
               >
-                <option value="" disabled>Select Your Country</option>
+                <option value="" disabled>
+                  Select Your Country
+                </option>
                 {countries.map((c) => (
                   <option key={c} value={c}>{c}</option>
                 ))}
@@ -154,10 +164,14 @@ export default function BuyNow() {
                 name="plan"
                 value={formData.plan}
                 onChange={handleChange}
-                className={`form-input form-select ${!formData.plan ? "placeholder-active" : ""}`}
+                className={`form-input form-select ${
+                  !formData.plan ? "placeholder-active" : ""
+                }`}
                 required
               >
-                <option value="" disabled>Select Your Plan</option>
+                <option value="" disabled>
+                  Select Your Forexacore Plan
+                </option>
                 {plans.map((p) => (
                   <option key={p} value={p}>{p}</option>
                 ))}
@@ -168,12 +182,18 @@ export default function BuyNow() {
               <input
                 type="text"
                 name="promoCode"
-                placeholder="Promo Code"
+                placeholder="Forexacore Promo Code"
                 value={formData.promoCode}
                 onChange={handleChange}
-                className={`form-input promo-input ${promoApplied ? "promo-applied" : ""}`}
+                className={`form-input promo-input ${
+                  promoApplied ? "promo-applied" : ""
+                }`}
               />
-              <button type="button" className="apply-btn" onClick={handleApply}>
+              <button
+                type="button"
+                className="apply-btn"
+                onClick={handleApply}
+              >
                 {promoApplied ? "Applied ✓" : "Apply"}
               </button>
             </div>
@@ -190,7 +210,7 @@ export default function BuyNow() {
                 />
                 <span className="checkbox-custom" />
                 <span className="checkbox-text">
-                  By buying a license, you are agreeing to our{" "}
+                  By buying a Forexacore instant funded prop firms license, you are agreeing to our{" "}
                   <a href="#" className="policy-link">Privacy Policy</a>{" "}
                   &{" "}
                   <a href="#" className="policy-link">Terms Of Service</a>
@@ -199,7 +219,8 @@ export default function BuyNow() {
             </div>
 
             <button type="submit" className="submit-btn">
-              <span className="lock-icon">🔒</span> Submit
+              <span className="lock-icon">🔒</span>
+              Submit
             </button>
 
           </form>

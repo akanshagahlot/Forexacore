@@ -1,18 +1,13 @@
 /* =============================================
    calculator-header.css — PropEA Calculator Header
-   Matches screenshot exactly:
-   - Deep navy background #060c21
-   - Dark teal/navy organic blob shapes on left & right
-   - Subtle dot grid overlay
-   - Bold white centered title
-   - Two muted-white paragraph blocks
+   Updated with Brand Colors
    ============================================= */
 
 /* ---------- Section wrapper ---------- */
 .calc-header {
   position: relative;
   width: 100%;
-  background: #060c21;          /* deep navy — same as rest of site */
+  background: #F5F7FA;           /* ← Background: White / very light gray */
   overflow: hidden;
   padding: 64px 24px 60px;
   display: flex;
@@ -21,12 +16,7 @@
   font-family: "Segoe UI", "Inter", Arial, sans-serif;
 }
 
-/* ---------- Organic blob shapes (left & right sides) ---------- */
-/*
-  Screenshot has dark teal/slate blob shapes on the left edge
-  and right edge — they look like rounded organic shapes,
-  slightly lighter than the bg, with no sharp border.
-*/
+/* ---------- Organic blob shapes ---------- */
 .calc-blob {
   position: absolute;
   top: 50%;
@@ -34,7 +24,7 @@
   width: 260px;
   height: 320px;
   border-radius: 52% 48% 60% 40% / 45% 55% 45% 55%;
-  background: #0d1f3c;          /* slightly lighter navy — exactly like screenshot */
+  background: #08285C;           /* ← Blob fill: Primary Button color */
   opacity: 0.85;
   pointer-events: none;
   z-index: 0;
@@ -43,28 +33,23 @@
 .calc-blob-left {
   left: -80px;
   border-radius: 40% 60% 55% 45% / 50% 40% 60% 50%;
-  /* second blob peeking below on left */
-  box-shadow: 0 160px 0 20px #0a1830;
+  box-shadow: 0 160px 0 20px rgba(30, 138, 143, 0.22); /* ← Accent: #1E8A8F tint */
 }
 
 .calc-blob-right {
   right: -80px;
   border-radius: 60% 40% 45% 55% / 40% 60% 40% 60%;
-  box-shadow: 0 160px 0 20px #0a1830;
+  box-shadow: 0 160px 0 20px rgba(30, 138, 143, 0.22); /* ← Accent: #1E8A8F tint */
 }
 
 /* ---------- Dot grid overlay ---------- */
-/*
-  Screenshot has a subtle dot/grid pattern across the entire header area.
-  Using radial-gradient on a pseudo layer to replicate it.
-*/
 .calc-dots {
   position: absolute;
   inset: 0;
   z-index: 0;
   background-image: radial-gradient(
     circle,
-    rgba(255, 255, 255, 0.07) 1px,
+    rgba(8, 40, 92, 0.08) 1px,   /* ← Dots: #08285C tint on light bg */
     transparent 1px
   );
   background-size: 28px 28px;
@@ -86,27 +71,25 @@
 
 /* ---------- Title ---------- */
 .calc-title {
-  font-size: 2.75rem;           /* ~44px — matches screenshot large bold title */
+  font-size: 2.75rem;
   font-weight: 800;
-  color: #ffffff;
+  color: #08285C;                /* ← Title: Dark navy (Primary Button color) */
   letter-spacing: -0.5px;
   line-height: 1.1;
   margin-bottom: 22px;
-  /* Subtle text glow matching the site's neon-blue accent feel */
-  text-shadow: 0 0 40px rgba(100, 160, 255, 0.15);
+  text-shadow: 0 0 40px rgba(30, 138, 143, 0.18); /* ← Subtle teal glow */
 }
 
 /* ---------- Description paragraphs ---------- */
 .calc-desc {
-  font-size: 1rem;              /* ~16px — matches screenshot body text */
+  font-size: 1rem;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(8, 40, 92, 0.72);  /* ← Body text: #08285C at 72% opacity */
   line-height: 1.7;
   text-align: center;
   margin-bottom: 0;
 }
 
-/* Second paragraph has extra top gap (matching screenshot spacing) */
 .calc-desc-second {
   margin-top: 20px;
 }
@@ -132,8 +115,13 @@
     height: 200px;
   }
 
-  .calc-blob-left  { left: -60px; }
-  .calc-blob-right { right: -60px; }
+  .calc-blob-left {
+    left: -60px;
+  }
+
+  .calc-blob-right {
+    right: -60px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -142,10 +130,10 @@
   }
 
   .calc-desc br {
-    display: none;        /* let text wrap naturally on small screens */
+    display: none;
   }
 
   .calc-blob {
-    display: none;        /* hide blobs on very small screens */
+    display: none;
   }
 }

@@ -1,8 +1,10 @@
+/* ─── FAQ Section ─── */
+
 .pricing-faq-section {
   width: 100%;
   min-height: 100vh;
-  background: #030719;
-  color: #ffffff;
+  background: #F5F7FA;                     /* light gray background */
+  color: #08285C;                          /* primary navy text */
   padding: 120px 0 80px;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
 }
@@ -28,12 +30,12 @@
   line-height: 1.16;
   font-weight: 800;
   letter-spacing: -1.5px;
-  color: #ffffff;
+  color: #08285C;                          /* primary navy heading */
   margin: 0 0 28px;
 }
 
 .pricing-faq-left h2 span {
-  background: linear-gradient(90deg, #8ef5dc, #f5d879, #c875e7);
+  background: linear-gradient(90deg, #1E8A8F, #08285C);  /* teal → navy gradient */
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -41,7 +43,7 @@
 .pricing-faq-left p {
   font-size: 19px;
   font-weight: 600;
-  color: #ffffff;
+  color: rgba(8, 40, 92, 0.62);           /* muted navy subtext */
   margin-bottom: 52px;
 }
 
@@ -53,39 +55,45 @@
 }
 
 .pricing-faq-buttons button {
-  background: transparent;
+  background: #08285C;                     /* solid navy primary button */
   color: #ffffff;
-  border: 1.5px solid #8f65ff;
-  border-left-color: #6ee7ff;
+  border: none;
   border-radius: 40px;
   padding: 15px 29px;
   font-size: 19px;
   font-weight: 700;
   cursor: pointer;
   min-width: 163px;
+  transition: background 0.22s ease;
 }
 
 .pricing-faq-buttons button:nth-child(2) {
   min-width: 293px;
+  background: transparent;                 /* outline variant for 2nd button */
+  color: #08285C;
+  border: 1.5px solid rgba(8, 40, 92, 0.3);
 }
 
 .pricing-faq-buttons button:hover {
-  background: rgba(255, 255, 255, 0.04);
+  background: #1E8A8F;                     /* hover → teal for both */
+  color: #ffffff;
+  border-color: #1E8A8F;
 }
 
+/* ─── FAQ Right ─── */
 .pricing-faq-right {
   padding-top: 10px;
 }
 
 .pricing-faq-item {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(8, 40, 92, 0.12); /* subtle navy divider */
 }
 
 .pricing-faq-question {
   width: 100%;
   background: transparent;
   border: none;
-  color: #ffffff;
+  color: #08285C;                          /* navy question text */
   padding: 26px 0;
   display: flex;
   justify-content: space-between;
@@ -103,18 +111,18 @@
 }
 
 .pricing-faq-question.active span:first-child {
-  color: #ffd074;
+  color: #1E8A8F;                          /* teal for active question */
 }
 
 .pricing-faq-icon {
   font-size: 28px;
-  color: #ffffff;
+  color: #08285C;                          /* navy icon default */
   line-height: 1;
   padding-top: 3px;
 }
 
 .pricing-faq-question.active .pricing-faq-icon {
-  color: #ffd074;
+  color: #1E8A8F;                          /* teal icon when active */
 }
 
 .pricing-faq-answer {
@@ -125,11 +133,12 @@
   font-size: 20px;
   line-height: 1.6;
   font-weight: 600;
-  color: #ffffff;
+  color: rgba(8, 40, 92, 0.65);           /* muted navy answer text */
   margin: 0;
   max-width: 540px;
 }
 
+/* ─── Responsive ─── */
 @media (max-width: 992px) {
   .pricing-faq-container {
     grid-template-columns: 1fr;

@@ -51,7 +51,7 @@ const SupportHero = () => {
                 <p>
                   Direct Contact Email us at
                   <br />
-                  <a href="mailto:Ops@PropEA.net">Ops@PropEA.net</a>
+                  <a href="mailto:Ops@forexacore.net">Ops@forexacore.net</a>
                 </p>
               </div>
             </div>

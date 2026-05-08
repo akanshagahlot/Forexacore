@@ -14,10 +14,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "PropEA | Pass Prop Firm Trading Challenges",
+  title: "ForexaCore | Smart Forex Trading Solutions",
+  
   description:
-    "PropEA's primary focus is the protection of your funds. Pass your prop challenge fully automated, without risky speculation.",
-  keywords: "PropEA, prop firm, trading bot, MetaTrader, EA, automated trading",
+    "ForexaCore provides smart, secure, and automated forex trading solutions to help traders grow with confidence and advanced technology.",
+
+  keywords:
+    "ForexaCore, forex trading, automated trading, forex EA, trading bot, MetaTrader, forex automation, prop firm trading",
+
   icons: {
     icon: "/favicon.ico",
   },

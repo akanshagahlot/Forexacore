@@ -8,7 +8,7 @@
 .section {
   width: 100%;
   padding: 80px 0 100px;
-  background: transparent;
+  background: #F5F7FA;
 }
 
 .container {
@@ -28,7 +28,7 @@
 .heading {
   font-size: 2.75rem;
   font-weight: 800;
-  color: #ffffff;
+  color: #08285C;
   line-height: 1.15;
   margin: 0;
   flex: 0 0 auto;
@@ -37,7 +37,7 @@
 
 .subtext {
   font-size: 1rem;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(8, 40, 92, 0.68);
   line-height: 1.7;
   margin: 0;
   max-width: 540px;
@@ -57,17 +57,17 @@
   display: flex;
   align-items: center;
   gap: 40px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #ffffff;
+  border: 1px solid rgba(8, 40, 92, 0.12);
   border-radius: 18px;
   padding: 36px 40px;
   overflow: hidden;
   isolation: isolate;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
   box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(8, 40, 92, 0.08);
 }
 
-/* Yellow/amber bottom accent line - same as screenshot */
 .planCard::after {
   content: '';
   position: absolute;
@@ -75,23 +75,24 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, #d97706, #f59e0b, #fbbf24, #f59e0b, #d97706);
+  background: linear-gradient(90deg, #08285C, #1E8A8F);
   border-radius: 0 0 18px 18px;
   opacity: 0.9;
 }
 
 .planCard:hover {
-  border-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(30, 138, 143, 0.45);
+  box-shadow: 0 16px 40px rgba(8, 40, 92, 0.12);
 }
 
 .planCard:hover::after {
   opacity: 1;
-  background: linear-gradient(90deg, #b45309, #f59e0b, #fde68a, #f59e0b, #b45309);
+  background: linear-gradient(90deg, #08285C, #1E8A8F, #08285C);
 }
 
 .highlighted {
-  background: rgba(255, 255, 255, 0.04);
-  border-color: rgba(255, 255, 255, 0.12);
+  background: #F5F7FA;
+  border-color: rgba(30, 138, 143, 0.35);
 }
 
 /* ─── Left: plan info ─── */
@@ -103,18 +104,18 @@
 .planName {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #08285C;
   margin: 0 0 10px;
   line-height: 1.3;
 }
 
 .planNameBlue {
-  color: #3B82F6;
+  color: #1E8A8F;
 }
 
 .planDesc {
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(8, 40, 92, 0.62);
   margin: 0;
   line-height: 1.6;
 }
@@ -135,18 +136,20 @@
   align-items: center;
   gap: 10px;
   font-size: 0.93rem;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(8, 40, 92, 0.78);
   font-weight: 400;
 }
 
 .checkIcon {
   flex-shrink: 0;
+  color: #1E8A8F;
 }
 
 .infoIcon {
   flex-shrink: 0;
   margin-left: 2px;
   cursor: pointer;
+  color: rgba(8, 40, 92, 0.45);
 }
 
 /* ─── Right: price + CTA ─── */
@@ -160,13 +163,13 @@
 .price {
   font-size: 2.4rem;
   font-weight: 800;
-  color: #ffffff;
+  color: #08285C;
   white-space: nowrap;
   letter-spacing: -0.5px;
 }
 
 .priceBlue {
-  color: #3B82F6;
+  color: #1E8A8F;
 }
 
 /* ─── CTA buttons ─── */
@@ -182,29 +185,30 @@
   padding: 14px 28px;
   min-width: 120px;
   white-space: nowrap;
-  transition: opacity 0.2s, background 0.2s;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
   cursor: pointer;
 }
 
 .ctaOutline {
   background: transparent;
-  color: #ffffff;
-  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  color: #08285C;
+  border: 1.5px solid rgba(8, 40, 92, 0.35);
 }
 
 .ctaOutline:hover {
-  border-color: rgba(255, 255, 255, 0.7);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: #1E8A8F;
+  background: rgba(30, 138, 143, 0.08);
+  color: #1E8A8F;
 }
 
 .ctaSolid {
-  background: #ffffff;
-  color: #0a0d1c;
+  background: #08285C;
+  color: #ffffff;
   border: none;
 }
 
 .ctaSolid:hover {
-  opacity: 0.88;
+  background: #1E8A8F;
 }
 
 .ctaSoldOut {
@@ -219,6 +223,7 @@
     gap: 28px;
     padding: 28px 28px;
   }
+
   .planInfo {
     flex: 0 0 220px;
   }
@@ -229,27 +234,33 @@
     flex-direction: column;
     gap: 16px;
   }
+
   .heading {
     font-size: 2rem;
     max-width: 100%;
   }
+
   .planCard {
     flex-direction: column;
     align-items: flex-start;
     gap: 24px;
     padding: 28px 24px;
   }
+
   .planInfo {
     flex: none;
     width: 100%;
   }
+
   .featureList {
     width: 100%;
   }
+
   .priceBlock {
     width: 100%;
     justify-content: space-between;
   }
+
   .price {
     font-size: 2rem;
   }

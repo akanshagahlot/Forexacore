@@ -1,288 +1,192 @@
-/* ── pricing.css ─────────────────────────────────────────────────────────── */
-
 .pricing-page {
+  width: 100%;
   min-height: 100vh;
- background: radial-gradient(circle at 50% 0%, #0b1228 0%, #050814 60%, #02040a 100%);
-  color: #e2e8f0;
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #F5F7FA;
+  color: #08285C;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
   position: relative;
   overflow: hidden;
-
-  padding: 60px 0 80px;
-  background-image: radial-gradient(600px circle at 50% 20%, rgba(59,130,246,0.15), transparent 70%);
+  padding: 80px 0 100px;
 }
 
-/* Subtle star-field dots in background */
+.pricing-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 14% 22%, rgba(30, 138, 143, 0.12), transparent 18%),
+    radial-gradient(circle at 84% 70%, rgba(8, 40, 92, 0.10), transparent 24%),
+    radial-gradient(circle at 50% 50%, rgba(30, 138, 143, 0.08), transparent 35%);
+  pointer-events: none;
+}
+
 .pricing-bg-dots {
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.18) 0%, transparent 100%),
-    radial-gradient(1px 1px at 30% 60%, rgba(255,255,255,0.12) 0%, transparent 100%),
-    radial-gradient(1px 1px at 55% 15%, rgba(255,255,255,0.15) 0%, transparent 100%),
-    radial-gradient(1px 1px at 75% 75%, rgba(255,255,255,0.1) 0%, transparent 100%),
-    radial-gradient(1px 1px at 90% 35%, rgba(255,255,255,0.13) 0%, transparent 100%),
-    radial-gradient(1.5px 1.5px at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 100%),
-    radial-gradient(1px 1px at 60% 50%, rgba(255,255,255,0.08) 0%, transparent 100%),
-    radial-gradient(1px 1px at 45% 90%, rgba(255,255,255,0.12) 0%, transparent 100%);
+    radial-gradient(circle, rgba(8, 40, 92, 0.12) 1px, transparent 1px),
+    radial-gradient(circle, rgba(30, 138, 143, 0.10) 1px, transparent 1px);
+  background-size: 70px 70px, 110px 110px;
+  background-position: 20px 30px, 60px 80px;
   pointer-events: none;
-  z-index: 0;
 }
 
 .pricing-container {
-  position: relative;
-  z-index: 1;
-  max-width: 1200px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 100px 24px;
+  padding: 0 24px;
+  position: relative;
+  z-index: 2;
 }
-
-/* ── Header ─────────────────────────────────────────────────────────────── */
 
 .pricing-header {
   text-align: center;
-  margin-bottom: 52px;
+  margin-bottom: 48px;
 }
 
 .pricing-title {
-  font-size: 2.6rem;
-  font-weight: 700;
- color: #f8fafc;
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #08285C;
   margin: 0 0 16px;
-  letter-spacing: -0.5px;
 }
 
 .pricing-subtitle {
-  font-size: 1.05rem;
-  color: white;
-  max-width: 680px;
-  margin: 0 auto;
-  line-height: 1.6;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: rgba(8, 40, 92, 0.78);
+  margin: 0;
 }
-
-/* ── Table wrapper ───────────────────────────────────────────────────────── */
 
 .pricing-table-wrapper {
   width: 100%;
   overflow-x: auto;
-  border-radius: 16px;
 }
 
 .pricing-table {
   width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  min-width: 700px;
+  min-width: 900px;
+  border-collapse: collapse;
+  table-layout: fixed;
 }
 
-/* ── Table Head ──────────────────────────────────────────────────────────── */
-
-.th-feature {
-  text-align: left;
-  padding: 20px 24px;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: white;
-  background: transparent;
-  width: 28%;
-  border-bottom: 1px solid rgba(255,255,255,0.07);
-}
-
-.th-plan {
+.pricing-table th,
+.pricing-table td {
+  border-bottom: 1px solid rgba(8, 40, 92, 0.12);
+  padding: 18px 0;
   text-align: center;
-  padding: 20px 16px;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #e2e8f0;
-  background: transparent;
-  border-bottom: 1px solid rgba(255,255,255,0.07);
-  min-width: 140px;
+  color: #08285C;
+}
+
+.th-feature,
+.td-label {
+  width: 25%;
+  text-align: left !important;
+}
+
+.th-feature,
+.th-plan {
+  font-size: 26px;
+  font-weight: 800;
+  color: #08285C;
 }
 
 .th-plan--highlight {
-  color: #4f8cff;
-  background: linear-gradient(
-    to bottom,
-    rgba(79,140,255,0.12),
-    rgba(79,140,255,0.03)
-  );
-  box-shadow: 0 0 20px rgba(79,140,255,0.15);
-}
-
-.th-plan--highlight::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-left: 1px solid rgba(59,130,246,0.2);
-  border-right: 1px solid rgba(59,130,246,0.2);
-  pointer-events: none;
-}
-
-/* ── Rows ────────────────────────────────────────────────────────────────── */
-
-.pricing-row td {
-  padding: 18px 16px;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  vertical-align: middle;
-  font-size: 0.97rem;
-}
-
-.pricing-row--price td {
-  border-bottom: none;
-  padding-top: 24px;
-  padding-bottom: 8px;
+  color: #1E8A8F;
 }
 
 .td-label {
-  text-align: left;
-  padding-left: 24px !important;
-  color: #c8d3e0;
-  font-size: 0.97rem;
-  display: flex;
+  font-size: 17px;
+  font-weight: 700;
+  color: #08285C;
+}
+
+.pricing-info-icon {
+  display: inline-flex;
   align-items: center;
-  gap: 6px;
-  white-space: nowrap;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 8px;
+  border: 2px solid rgba(8, 40, 92, 0.7);
+  border-radius: 50%;
+  color: #08285C;
+  font-size: 14px;
+  font-weight: 800;
+  vertical-align: middle;
 }
-
-/* Ensure td-label works as a table cell (flex inside td) */
-td.td-label {
-  display: table-cell;
-}
-
-.td-cell {
-  text-align: center;
-  background: transparent;
-}
-
-.td-cell--highlight {
-  background: rgba(59, 130, 246, 0.05);
-  position: relative;
-}
-
-.td-cell--highlight::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-left: 1px solid rgba(59,130,246,0.18);
-  border-right: 1px solid rgba(59,130,246,0.18);
-  pointer-events: none;
-}
-
-/* ── Cell content ────────────────────────────────────────────────────────── */
 
 .cell-text {
-  font-size: 0.95rem;
-  color: #e2e8f0;
-  font-weight: 500;
+  font-size: 17px;
+  font-weight: 700;
+  color: #08285C;
 }
 
-/* Checkmark icon */
+/* ── CHECK ICON ── */
 .check-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-/* Info icon */
-.pricing-info-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  border: 1px solid #475569;
-  color: #94a3b8;
-  font-size: 0.7rem;
-  font-weight: 700;
-  cursor: pointer;
-  flex-shrink: 0;
-  margin-left: 4px;
-  vertical-align: middle;
-  line-height: 1;
-}
-
-/* Price cells */
 .price-cell {
-  font-size: 1.5rem;
+  font-size: 26px;
   font-weight: 800;
-  color: #ffffff;
-  display: block;
-  text-align: center;
+  color: #08285C;
 }
 
 .price-highlight {
-  color: #3b82f6;
+  color: #1E8A8F;
 }
-
-/* ── CTA row ─────────────────────────────────────────────────────────────── */
 
 .td-cta {
-  padding: 12px 16px 28px;
-  text-align: center;
-  background: transparent;
-}
-
-.td-cta--highlight {
-  background: rgba(59, 130, 246, 0.05);
+  padding-top: 20px !important;
+  padding-bottom: 22px !important;
 }
 
 .get-started-btn {
-  display: inline-block;
-  padding: 14px 28px;
-  border-radius: 50px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
+  min-width: 166px;
+  height: 58px;
+  border-radius: 100px;
+  border: 1.5px solid #08285C;
   background: transparent;
-  color: #e2e8f0;
-  border: 1.5px solid rgba(255, 255, 255, 0.3);
-  min-width: 140px;
+  color: #08285C;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
 }
 
 .get-started-btn:hover {
-  background: rgba(255,255,255,0.08);
-  border-color: rgba(255,255,255,0.5);
+  background: #1E8A8F;
+  border-color: #1E8A8F;
+  color: #ffffff;
 }
 
 .get-started-btn--highlight {
-  background: #ffffff;
-  color: #0a0f1e;
-  border-color: #ffffff;
+  background: #08285C;
+  border-color: #08285C;
+  color: #ffffff;
 }
 
 .get-started-btn--highlight:hover {
-  background: #e2e8f0;
-  border-color: #e2e8f0;
+  background: #1E8A8F;
+  border-color: #1E8A8F;
+  color: #ffffff;
 }
 
-/* ── Responsive ──────────────────────────────────────────────────────────── */
-
 @media (max-width: 768px) {
+  .pricing-page {
+    padding: 70px 0 80px;
+  }
+
   .pricing-title {
-    font-size: 1.9rem;
+    font-size: 32px;
   }
 
   .pricing-subtitle {
-    font-size: 0.95rem;
-  }
-
-  .pricing-table {
-    min-width: 560px;
-  }
-
-  .th-plan,
-  .td-cell,
-  .td-cta {
-    min-width: 110px;
-    padding-left: 8px;
-    padding-right: 8px;
-  }
-
-  .get-started-btn {
-    min-width: 100px;
-    padding: 12px 16px;
-    font-size: 0.85rem;
+    font-size: 16px;
   }
 }

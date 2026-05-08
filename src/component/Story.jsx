@@ -13,17 +13,17 @@ export default function Story() {
           <h2 className={styles.heading}>
             The Story of
             <br />
-            <span className={styles.brandName}>PropEA</span>
+            <span className={styles.brandName}>forexacore</span>
           </h2>
 
           <div className={styles.bodyText}>
             <p>
-              Just like you, we&apos;re a group of traders trying to make it out there.
+              Just like you, we&apos;re a group of forex prop trading firms traders trying to make it out there.
             </p>
             <p>
               We&apos;ve been in the market for over 15 years, and we got frustrated
-              seeing 95% of traders losing Prop challenges, but deep down we knew
-              there must be a way to tackle it, and that&apos;s how PropEA came about.
+              seeing 95% of traders losing free prop firm challenge accounts, but deep down we knew
+              there must be a way to tackle it with best prop firms forex, and that&apos;s how forexacore — a funded forex prop firm — came about.
             </p>
           </div>
 
@@ -38,7 +38,7 @@ export default function Story() {
           <div className={styles.glowBg} />
           <Image
             src="/images/home/story.png"
-            alt="PropEA Story Illustration"
+            alt="forexacore funded forex prop firm Story Illustration"
             width={700}
             height={700}
             className={styles.illustration}

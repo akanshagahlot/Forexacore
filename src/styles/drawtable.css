@@ -1,19 +1,20 @@
 .draws-section {
   width: 100%;
   min-height: 540px;
-  background: linear-gradient(180deg, #080b22 0%, #030719 100%);
+  background: linear-gradient(180deg, #F5F7FA 0%, #e8ecf2 100%);
   padding: 145px 24px 60px;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
-  color: #ffffff;
+  color: #08285C;
 }
 
 .draws-box {
   max-width: 1116px;
   margin: 0 auto;
-  border: 1px solid #78dfff;
+  border: 1px solid #1E8A8F;
   border-radius: 18px;
-  background: rgba(17, 23, 43, 0.82);
+  background: #ffffff;
   padding: 34px 49px 50px;
+  box-shadow: 0 8px 32px rgba(8, 40, 92, 0.10);
 }
 
 .draws-table {
@@ -31,15 +32,15 @@
 
 .draws-bar.upcoming {
   justify-content: space-between;
-  color: #020817;
-  background: linear-gradient(90deg, #93f4df 0%, #ebc38e 58%, #b35cf4 100%);
+  color: #ffffff;
+  background: linear-gradient(90deg, #08285C 0%, #1E8A8F 100%);
 }
 
 .draws-bar.previous {
   justify-content: flex-start;
-  color: #020817;
+  color: #ffffff;
   margin-top: 17px;
-  background: linear-gradient(90deg, #79deed 0%, #8eaaf1 55%, #a855f7 100%);
+  background: linear-gradient(90deg, #08285C 0%, #1E8A8F 55%, #D4AF37 100%);
 }
 
 .draws-row {
@@ -50,20 +51,20 @@
 
 .draws-head {
   min-height: 58px;
-  background: #070826;
-  border-bottom: 1px solid rgba(137, 127, 255, 0.65);
+  background: #F5F7FA;
+  border-bottom: 1px solid rgba(30, 138, 143, 0.65);
 }
 
 .draws-head span {
   padding: 0 20px;
   font-size: 16px;
   font-weight: 800;
-  color: #ffffff;
+  color: #08285C;
   white-space: nowrap;
 }
 
 .previous-head span {
-  color: rgba(255, 255, 255, 0.62);
+  color: rgba(8, 40, 92, 0.55);
 }
 
 @media (max-width: 900px) {

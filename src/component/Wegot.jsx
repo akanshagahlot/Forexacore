@@ -12,7 +12,7 @@ export default function Wegot() {
         <div className="imgBox">
           <Image
             src="/images/home/cover.png"
-            alt="We got you covered illustration"
+            alt="Forexacore best prop firms forex we got you covered illustration"
             width={600}
             height={650}
             style={{ width: "100%", height: "auto", objectFit: "contain" }}
@@ -24,7 +24,7 @@ export default function Wegot() {
           <h2>We Got You Covered</h2>
 
           <p>
-            You don't need to be an expert to use PropEA, follow our
+            You don't need to be an expert to use forexacore prop firm ea, follow our
             step-by-step guide to get everything up and running. If you
             still need help, our team is happy to help.
           </p>
@@ -51,9 +51,9 @@ export default function Wegot() {
           </h2>
 
           <ul>
-            <li>Bulletproof Method</li>
-            <li>Easy to Implement</li>
-            <li>Great value for money</li>
+            <li>Bulletproof Method for instant funded prop firms</li>
+            <li>Easy to Implement prop firm instant funding</li>
+            <li>Great forexacore pricing value for money</li>
           </ul>
 
           <button className="btn">Join us</button>
@@ -62,10 +62,11 @@ export default function Wegot() {
         {/* RIGHT CONTENT */}
         <div className="rightContent">
           <p>
-            We know how painful it is to lose real money in a demo account!
-            In essence, that's what a prop challenge is about. Therefore,
-            we set forth to find a proven method to pass prop challenges,
-            and today we're delighted to share it with you!
+            We know how painful it is to lose real money in a free prop firm
+            challenge demo account! In essence, that's what a prop challenge
+            is about. Therefore, we set forth to find a proven method for
+            funded forex prop firm traders to pass prop challenges across
+            forex prop trading firms, and today we're delighted to share it with you!
           </p>
 
           <div className="platforms">

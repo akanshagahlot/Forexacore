@@ -40,7 +40,11 @@ export default function ChatBox() {
             )}
 
             {!messageScreen ? (
-              <img src="/images/logo.png" alt="Logo" className="chat-logo" />
+              <img
+                src="/images/logo.png"
+                alt="Forexacore best prop firms forex"
+                className="chat-logo"
+              />
             ) : (
               <h3>Messages</h3>
             )}
@@ -55,17 +59,24 @@ export default function ChatBox() {
               <h1>Hi there 👋</h1>
 
               <p>
-                Need help? Speak to one of our agents who will gladly answer
-                your questions.
+                Need help with funded trading plans, prop firm instant funding,
+                or forexacore pricing? Speak to one of our agents who will
+                gladly answer your questions.
               </p>
 
               <div className="faq-card">
-                <img src="/images/logo.png" alt="PropEA" className="big-logo" />
+                <img
+                  src="/images/logo.png"
+                  alt="Forexacore funded forex prop firm"
+                  className="big-logo"
+                />
 
-                <h3>PropEA Extended FAQs</h3>
+                <h3>Forexacore Extended FAQs</h3>
+
                 <p>
-                  An extensive list of the most frequently asked questions with
-                  detailed answers.
+                  An extensive list of the most frequently asked questions about
+                  best prop firms forex, free prop firm challenge, and forex prop
+                  firm pricing with detailed answers.
                 </p>
               </div>
 
@@ -100,7 +111,10 @@ export default function ChatBox() {
                 <small>
                   Customer Support <span>now</span>
                 </small>
-                <p>Welcome to PropEA, if you need help...</p>
+                <p>
+                  Welcome to Forexacore, a funded forex prop firm — if you need
+                  help with instant funded prop firms or prop firm ea...
+                </p>
               </div>
             </div>
           )}
@@ -108,7 +122,7 @@ export default function ChatBox() {
           <div className="chat-footer">
             <button onClick={() => setMessageScreen(false)}>⌂</button>
             <button onClick={() => setMessageScreen(true)}>▢</button>
-            <span>PropEA Support</span>
+            <span>Forexacore Support</span>
           </div>
         </div>
       )}

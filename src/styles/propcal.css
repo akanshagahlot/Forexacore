@@ -1,9 +1,11 @@
+/* ─── PropCal Page ─── */
+
 .propcal-page {
   min-height: 100vh;
-  background: #070a25;
+  background: #F5F7FA;                     /* light gray background */
   position: relative;
   overflow: hidden;
-  color: white;
+  color: #08285C;                          /* primary navy text */
   padding: 90px 8%;
   font-family: "Inter", sans-serif;
 }
@@ -12,9 +14,9 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 15% 30%, rgba(98, 75, 255, 0.25), transparent 28%),
-    radial-gradient(circle at 85% 40%, rgba(195, 92, 255, 0.18), transparent 30%),
-    linear-gradient(180deg, #090b2d 0%, #070820 100%);
+    radial-gradient(circle at 15% 30%, rgba(30, 138, 143, 0.1), transparent 28%),
+    radial-gradient(circle at 85% 40%, rgba(8, 40, 92, 0.07), transparent 30%),
+    linear-gradient(180deg, rgba(8, 40, 92, 0.04) 0%, transparent 100%);
   opacity: 1;
 }
 
@@ -23,8 +25,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(8, 40, 92, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(8, 40, 92, 0.04) 1px, transparent 1px);
   background-size: 95px 95px;
 }
 
@@ -36,7 +38,7 @@
   gap: 26px;
 }
 
-/* ─── TOP DROPDOWN SELECTOR ─── */
+/* ─── Top Select ─── */
 .top-select-wrap {
   position: relative;
   margin-bottom: 28px;
@@ -44,44 +46,44 @@
 
 .top-select {
   width: 100%;
-  border: 1px solid #8d63ff;
+  border: 1px solid rgba(8, 40, 92, 0.25); /* navy border */
   border-radius: 14px;
   padding: 20px 24px;
-  color: #ffd889;
+  color: #08285C;                          /* navy text */
   font-weight: 700;
   font-size: 16px;
-  background: #070721;
+  background: #ffffff;                     /* white bg */
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: space-between;
   text-align: left;
   transition: border-color 0.2s;
+  box-shadow: 0 2px 8px rgba(8, 40, 92, 0.06);
 }
 
 .top-select:hover {
-  border-color: #b08aff;
+  border-color: #1E8A8F;                  /* teal on hover */
 }
 
 .top-select-arrow {
   font-size: 11px;
-  color: #8d63ff;
+  color: #1E8A8F;                          /* teal arrow */
   margin-left: 10px;
   flex-shrink: 0;
 }
 
-/* ─── DROPDOWN MENU ─── */
 .dropdown-menu {
   position: absolute;
   top: calc(100% + 4px);
   left: 0;
   right: 0;
   z-index: 100;
-  background: #0e1035;
-  border: 1px solid #7b6cff;
+  background: #ffffff;                     /* white dropdown */
+  border: 1px solid rgba(30, 138, 143, 0.3);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 12px 40px rgba(100, 60, 255, 0.35);
+  box-shadow: 0 12px 40px rgba(8, 40, 92, 0.12);
   animation: dropIn 0.18s ease;
 }
 
@@ -95,13 +97,13 @@
   padding: 18px 24px;
   background: transparent;
   border: none;
-  color: #c8c3f5;
+  color: #08285C;                          /* navy item text */
   font-size: 15px;
   font-weight: 600;
   text-align: left;
   cursor: pointer;
   transition: background 0.15s, color 0.15s;
-  border-bottom: 1px solid rgba(123, 108, 255, 0.18);
+  border-bottom: 1px solid rgba(8, 40, 92, 0.07);
 }
 
 .dropdown-item:last-child {
@@ -109,27 +111,28 @@
 }
 
 .dropdown-item:hover {
-  background: rgba(141, 99, 255, 0.15);
-  color: #fff;
+  background: rgba(30, 138, 143, 0.08);
+  color: #1E8A8F;                          /* teal on hover */
 }
 
 .dropdown-item.selected {
-  background: rgba(141, 99, 255, 0.22);
-  color: #ffd889;
+  background: rgba(8, 40, 92, 0.06);
+  color: #08285C;
+  font-weight: 800;
 }
 
-/* ─── CALC CARD ─── */
+/* ─── Calc Card ─── */
 .calc-card {
-  border: 1px solid #7b6cff;
+  border: 1px solid rgba(8, 40, 92, 0.14);
   border-radius: 18px;
   padding: 16px;
-  background: rgba(20, 21, 51, 0.92);
-  box-shadow: 0 0 25px rgba(137, 80, 255, 0.2);
+  background: #ffffff;                     /* white card */
+  box-shadow: 0 4px 24px rgba(8, 40, 92, 0.08);
 }
 
 .gradient-title {
-  background: linear-gradient(90deg, #a8f7d2, #f4d69d, #b942ee);
-  color: #000;
+  background: #08285C;                     /* solid navy title bar */
+  color: #ffffff;
   text-align: center;
   padding: 18px;
   border-radius: 5px;
@@ -137,7 +140,7 @@
   margin-bottom: 16px;
 }
 
-/* ─── INPUT ROWS ─── */
+/* ─── Input Row ─── */
 .input-row {
   display: grid;
   grid-template-columns: 180px 1fr;
@@ -146,7 +149,7 @@
 }
 
 .input-row label {
-  color: #cfd0dc;
+  color: #08285C;                          /* navy label */
   font-size: 17px;
   font-weight: 700;
 }
@@ -155,7 +158,8 @@
   display: inline-flex;
   width: 19px;
   height: 19px;
-  border: 2px solid #e8e8ef;
+  border: 2px solid #1E8A8F;              /* teal help border */
+  color: #1E8A8F;                          /* teal help icon */
   border-radius: 50%;
   align-items: center;
   justify-content: center;
@@ -167,30 +171,31 @@
 .input-wrap {
   display: flex;
   align-items: center;
-  background: #060720;
+  background: #F5F7FA;                     /* light gray input bg */
   border-radius: 7px;
   overflow: hidden;
+  border: 1px solid rgba(8, 40, 92, 0.1);
 }
 
 .input-wrap input,
 .input-row > input {
   width: 100%;
-  background: #060720;
+  background: #F5F7FA;
   border: none;
   outline: none;
-  color: white;
+  color: #08285C;                          /* navy input text */
   padding: 14px;
   font-size: 15px;
   border-radius: 7px;
 }
 
 .input-wrap input::placeholder {
-  color: #5f6176;
+  color: rgba(8, 40, 92, 0.35);
   font-weight: 600;
 }
 
 .input-wrap button {
-  background: #121431;
+  background: #08285C;                     /* navy stepper button */
   color: white;
   border: none;
   width: 37px;
@@ -204,22 +209,22 @@
 }
 
 .input-wrap button:hover {
-  background: #1e2050;
+  background: #1E8A8F;                     /* teal on hover */
 }
 
 .input-wrap button:first-of-type {
-  color: #ff5fae;
+  color: #ffffff;
 }
 
 .suffix {
-  background: linear-gradient(180deg, #c7f6c9, #e693df);
-  color: #050505;
+  background: #08285C;                     /* navy suffix badge */
+  color: #ffffff;
   padding: 13px;
   font-weight: 800;
   flex-shrink: 0;
 }
 
-/* ─── SCENARIO BUTTONS ─── */
+/* ─── Scenario Buttons ─── */
 .scenario-buttons {
   display: flex;
   justify-content: center;
@@ -228,34 +233,38 @@
 }
 
 .scenario {
-  border: none;
+  border: 1.5px solid rgba(8, 40, 92, 0.2);
   padding: 13px 28px;
   border-radius: 30px;
   font-weight: 700;
-  background: #f4f4f4;
-  color: #000;
+  background: #ffffff;
+  color: #08285C;
   cursor: pointer;
-  transition: box-shadow 0.15s;
+  transition: box-shadow 0.15s, border-color 0.15s;
 }
 
 .scenario.pink {
-  background: linear-gradient(90deg, #c9f3c2, #d15bd8);
+  background: #08285C;                     /* navy filled scenario */
+  color: #ffffff;
+  border-color: #08285C;
 }
 
 .scenario.active {
-  box-shadow: 0 0 0 2px white;
+  box-shadow: 0 0 0 2px #1E8A8F;          /* teal active ring */
+  border-color: #1E8A8F;
 }
 
-/* ─── WIN SCENARIO RESULT BOX ─── */
+/* ─── Result Box ─── */
 .result-box {
-  background: black;
+  background: #F5F7FA;
   border-radius: 3px;
   overflow: hidden;
+  border: 1px solid rgba(8, 40, 92, 0.08);
 }
 
 .result-title {
-  background: linear-gradient(90deg, #86e4ef, #b847ee);
-  color: black;
+  background: #08285C;                     /* navy result title */
+  color: #ffffff;
   text-align: center;
   padding: 12px;
   font-weight: 900;
@@ -268,50 +277,48 @@
 }
 
 .result-grid h4 {
-  color: #ffd889;
+  color: #1E8A8F;                          /* teal result heading */
   margin: 0 0 12px;
 }
 
 .result-grid p {
   margin: 0;
-  color: white;
+  color: #08285C;
 }
 
-/* ─── COLOR UTILITIES ─── */
 .green {
-  color: #2ce465;
+  color: #1E8A8F;                          /* teal positive value */
   margin-left: 18px;
 }
 
 .red {
-  color: #ff244f;
+  color: #e05252;                          /* keep red for negative/loss */
   margin-left: 18px;
 }
 
 .gold-text {
-  color: #ffd889;
+  color: #1E8A8F;                          /* teal replacing gold */
 }
 
-/* ─── BLACK RESULT BAR ─── */
 .black-result {
-  background: #000;
+  background: #08285C;                     /* navy dark result row */
   padding: 18px;
   display: grid;
   grid-template-columns: 1fr auto auto;
   align-items: center;
   gap: 12px;
   border-radius: 4px;
-  color: #ffd889;
+  color: #ffffff;
   font-weight: 700;
   margin-top: 4px;
 }
 
 .black-result strong {
-  color: white;
+  color: #ffffff;
   font-size: 17px;
 }
 
-/* ─── SWITCH BUTTONS ─── */
+/* ─── Switch Buttons ─── */
 .switch-buttons {
   display: flex;
   gap: 16px;
@@ -319,73 +326,71 @@
 }
 
 .switch-buttons button {
-  background: linear-gradient(90deg, #b8f4cd, #cf61cf);
+  background: #08285C;                     /* navy switch button */
+  color: #ffffff;
   border: none;
   padding: 14px 24px;
   border-radius: 30px;
   font-weight: 800;
   cursor: pointer;
-  transition: opacity 0.15s, transform 0.15s;
+  transition: background 0.15s, transform 0.15s;
 }
 
 .switch-buttons button:hover {
-  opacity: 0.88;
+  background: #1E8A8F;                     /* teal on hover */
   transform: translateY(-1px);
 }
 
-/* ─── 1ST PHASE POTENTIAL OUTCOMES ─── */
+/* ─── Outcomes Card ─── */
 .outcomes-card {
   margin-top: 20px;
-  border: 1px solid #7b6cff;
+  border: 1px solid rgba(8, 40, 92, 0.14);
   border-radius: 18px;
   overflow: hidden;
-  background: rgba(20, 21, 51, 0.92);
-  box-shadow: 0 0 25px rgba(137, 80, 255, 0.15);
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(8, 40, 92, 0.07);
 }
 
 .outcomes-title {
-  background: linear-gradient(90deg, #7dd9eb, #a855d4);
-  color: #000;
+  background: #08285C;                     /* navy outcomes title */
+  color: #ffffff;
   text-align: center;
   padding: 14px 16px;
   font-weight: 800;
   font-size: 15px;
 }
 
-/* ─── 2ND PHASE TITLE (cyan-to-purple matching screenshot) ─── */
 .outcomes-title-2nd {
-  background: linear-gradient(90deg, #5bc8e8, #7b3fbe);
-  color: #000;
+  background: #1E8A8F;                     /* teal 2nd title variant */
+  color: #ffffff;
 }
 
 .outcomes-table {
   width: 100%;
 }
 
-/* Header row — LIVE Account | PROP Account */
 .outcomes-header {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #000;
-  border-bottom: 1px solid rgba(123, 108, 255, 0.2);
+  background: #F5F7FA;
+  border-bottom: 1px solid rgba(8, 40, 92, 0.1);
 }
 
 .outcomes-col-label {
   padding: 13px 18px;
   font-weight: 700;
   font-size: 14px;
-  color: #ffd889;
+  color: #1E8A8F;                          /* teal column labels */
 }
 
 .outcomes-col-label:first-child {
-  border-right: 1px solid rgba(123, 108, 255, 0.25);
+  border-right: 1px solid rgba(8, 40, 92, 0.1);
 }
 
-/* Data rows */
 .outcomes-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid rgba(123, 108, 255, 0.12);
+  border-bottom: 1px solid rgba(8, 40, 92, 0.07);
   transition: background 0.15s;
 }
 
@@ -394,7 +399,7 @@
 }
 
 .outcomes-row:hover {
-  background: rgba(141, 99, 255, 0.07);
+  background: rgba(30, 138, 143, 0.05);
 }
 
 .outcomes-cell {
@@ -405,53 +410,51 @@
 }
 
 .outcomes-cell:first-child {
-  border-right: 1px solid rgba(123, 108, 255, 0.2);
+  border-right: 1px solid rgba(8, 40, 92, 0.08);
 }
 
 .oc-name {
-  color: #c8c3f5;
+  color: rgba(8, 40, 92, 0.65);           /* muted navy label */
   font-size: 14px;
   font-weight: 500;
 }
 
 .oc-val {
-  color: #ffffff;
+  color: #08285C;
   font-weight: 700;
   font-size: 14px;
 }
 
 .oc-val.green {
-  color: #2ce465;
+  color: #1E8A8F;
   margin-left: 0;
 }
 
 .oc-val.red {
-  color: #ff244f;
+  color: #e05252;
   margin-left: 0;
 }
 
-/* ─── SPREAD BAR ─── */
 .spread-bar {
-  background: #3b2a7a;
+  background: #08285C;                     /* navy spread bar */
   color: #ffffff;
   text-align: center;
   padding: 14px 18px;
   font-weight: 700;
   font-size: 14px;
-  border-top: 1px solid rgba(123, 108, 255, 0.2);
+  border-top: 1px solid rgba(8, 40, 92, 0.12);
 }
 
-/* ─── COST TO GET FUNDED BAR ─── */
 .cost-funded-bar {
-  background: #d4b483;
-  color: #1a1a1a;
+  background: #1E8A8F;                     /* teal replacing gold bar */
+  color: #ffffff;
   text-align: center;
   padding: 14px 18px;
   font-weight: 800;
   font-size: 15px;
 }
 
-/* ─── TIPS RIGHT COLUMN ─── */
+/* ─── Tips / Why Card ─── */
 .tips-right {
   display: flex;
   flex-direction: column;
@@ -459,42 +462,46 @@
 }
 
 .tips-card {
-  background: rgba(25, 27, 60, 0.9);
+  background: #ffffff;
   border-radius: 14px;
   padding: 20px;
-  color: #cdd1ff;
+  color: rgba(8, 40, 92, 0.72);
   line-height: 1.6;
+  border: 1px solid rgba(8, 40, 92, 0.1);
+  box-shadow: 0 2px 12px rgba(8, 40, 92, 0.06);
 }
 
 .tips-card h2 {
   margin-top: 0;
-  color: white;
+  color: #08285C;
   font-size: 28px;
 }
 
 .why-card {
-  border: 1px solid rgba(141, 99, 255, 0.25);
+  border: 1px solid rgba(30, 138, 143, 0.28); /* teal border on why card */
 }
 
+/* ─── Get Started Button ─── */
 .get-started-btn {
   margin-top: 16px;
-  background: linear-gradient(90deg, #b8f4cd, #cf61cf);
+  background: #08285C;                     /* solid navy CTA */
+  color: #ffffff;
   border: none;
   padding: 14px 28px;
   border-radius: 30px;
   font-weight: 800;
   font-size: 15px;
   cursor: pointer;
-  transition: opacity 0.15s, transform 0.15s;
+  transition: background 0.15s, transform 0.15s;
   display: inline-block;
 }
 
 .get-started-btn:hover {
-  opacity: 0.88;
+  background: #1E8A8F;                     /* teal on hover */
   transform: translateY(-1px);
 }
 
-/* ─── RESPONSIVE ─── */
+/* ─── Responsive ─── */
 @media (max-width: 900px) {
   .propcal-container {
     grid-template-columns: 1fr;

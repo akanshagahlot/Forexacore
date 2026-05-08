@@ -9,17 +9,17 @@ const videos = [
   },
   {
     img: "/images/review2.jpg",
-    alt: "PropEA smash 200k challenge video thumbnail",
+    alt: "forexacore smash 200k challenge video thumbnail",
     link: "https://www.youtube.com/playlist?list=PLKVhG9CW7OB4vYQc3uB8rqADKlT7csdt1",
   },
   {
     img: "/images/review3.jpg",
-    alt: "PropEA video unavailable thumbnail",
-    link: "https://www.youtube.com/results?search_query=PropEA+Petko+Aleksandrov",
+    alt: "forexacore video unavailable thumbnail",
+    link: "https://www.youtube.com/results?search_query=forexacore+Petko+Aleksandrov",
   },
   {
     img: "/images/review4.jpg",
-    alt: "PropEA works review video thumbnail",
+    alt: "forexacore works review video thumbnail",
     link: "https://www.youtube.com/watch?v=fuv4EsqW0pQ",
   },
 ];

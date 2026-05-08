@@ -1,13 +1,12 @@
 /* =============================================
-   HOW IT WORKS — PropEA
-   Exact match: propea.net screenshots
+   HOW IT WORKS — ForexaCore
+   Updated with Brand Colors
    ============================================= */
 
 .hiw-section {
   width: 100%;
   padding: 80px 0 100px;
-    background: #020617;
-
+  background: #F5F7FA;
 }
 
 /* ── Two-column grid ── */
@@ -35,8 +34,7 @@
   max-width: 560px;
   height: auto;
   object-fit: contain;
-  /* subtle glow to match dark bg */
-  filter: drop-shadow(0 8px 40px rgba(30, 60, 120, 0.35));
+  filter: drop-shadow(0 8px 40px rgba(8, 40, 92, 0.15));
 }
 
 /* ══════════════════════════
@@ -52,7 +50,7 @@
 .hiw-heading {
   font-size: clamp(2.2rem, 3.5vw, 3rem);
   font-weight: 800;
-  color: #ffffff;
+  color: #08285C;
   line-height: 1.15;
   letter-spacing: -0.02em;
   margin: 0;
@@ -68,7 +66,7 @@
 .hiw-body-text p {
   font-size: 1rem;
   line-height: 1.72;
-  color: #c5c8d8;
+  color: rgba(8, 40, 92, 0.7);
   margin: 0;
 }
 
@@ -88,7 +86,7 @@
   gap: 14px;
   font-size: 1rem;
   font-weight: 500;
-  color: #ffffff;
+  color: #08285C;
   line-height: 1.5;
 }
 
@@ -107,9 +105,8 @@
   justify-content: center;
   width: fit-content;
   padding: 15px 42px;
-  /* dark pill with border — exact match from screenshot */
-  background: transparent;
-  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  background: #08285C;
+  border: 1.5px solid #08285C;
   color: #ffffff;
   font-size: 1rem;
   font-weight: 600;
@@ -121,9 +118,10 @@
 }
 
 .hiw-cta-btn:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.55);
+  background: #1E8A8F;
+  border-color: #1E8A8F;
   transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30, 138, 143, 0.3);
 }
 
 /* ══════════════════════════
@@ -152,9 +150,25 @@
 }
 
 @media (max-width: 600px) {
-  .hiw-section  { padding: 60px 0 70px; }
-  .hiw-inner    { padding: 0 20px; gap: 36px; }
-  .hiw-heading  { font-size: clamp(1.8rem, 7vw, 2.4rem); }
-  .hiw-diagram-img { max-width: 100%; }
-  .hiw-cta-btn  { padding: 13px 32px; font-size: 0.95rem; }
+  .hiw-section {
+    padding: 60px 0 70px;
+  }
+
+  .hiw-inner {
+    padding: 0 20px;
+    gap: 36px;
+  }
+
+  .hiw-heading {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+  }
+
+  .hiw-diagram-img {
+    max-width: 100%;
+  }
+
+  .hiw-cta-btn {
+    padding: 13px 32px;
+    font-size: 0.95rem;
+  }
 }

@@ -4,13 +4,15 @@
   left: 0;
   right: 0;
   z-index: 9999;
-  background-color: #1a2035;
+  background: linear-gradient(90deg, #08285C 0%, #0d356f 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
   padding: 14px 24px;
-  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.3);
+    height: 72px;
+  box-shadow: 0 -4px 20px rgba(8, 40, 92, 0.18);
+  border-top: 1px solid rgba(30, 138, 143, 0.22);
 }
 
 .telegramContent {
@@ -21,18 +23,18 @@
 
 .telegramIcon {
   flex-shrink: 0;
-  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.2));
+  filter: drop-shadow(0 0 4px rgba(30, 138, 143, 0.35));
 }
 
 .telegramText {
-  color: #ffffff;
+  color: #F5F7FA;
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
 }
 
 .joinButton {
-  background: linear-gradient(135deg, #4facfe 0%, #00c6ff 100%);
+  background: #1E8A8F;
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
@@ -40,12 +42,15 @@
   border-radius: 30px;
   text-decoration: none;
   white-space: nowrap;
-  transition: opacity 0.2s ease, transform 0.1s ease;
+  transition: all 0.25s ease;
   flex-shrink: 0;
+  border: 1px solid transparent;
 }
 
 .joinButton:hover {
-  opacity: 0.9;
+  background: #F5F7FA;
+  color: #08285C;
+  border-color: #1E8A8F;
   transform: scale(1.03);
 }
 

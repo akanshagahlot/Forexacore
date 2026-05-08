@@ -369,7 +369,7 @@ export default function Propmeter() {
             <GaugeSVG score={score} />
           </div>
           <div className="cta-box">
-            <p>Insure your Prop challenges against failure with PropEA, pass or recover your challenge fees!</p>
+            <p>Insure your Prop challenges against failure with forexacore, pass or recover your challenge fees!</p>
             <button className="cta-btn">Get Started</button>
           </div>
         </div>

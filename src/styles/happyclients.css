@@ -1,13 +1,12 @@
 .happy-section {
   width: 100%;
   min-height: 540px;
- 
-  color: #ffffff;
+  color: #08285C;
   font-family: "Segoe UI", sans-serif;
   overflow: hidden;
   position: relative;
   padding: 35px 0 0;
-  background: #020617;
+  background: #F5F7FA;
 }
 
 .happy-section::before {
@@ -15,8 +14,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 80% 45%, rgba(122, 64, 255, 0.18), transparent 35%),
-    radial-gradient(circle at 25% 60%, rgba(34, 105, 255, 0.12), transparent 38%);
+    radial-gradient(circle at 80% 45%, rgba(30, 138, 143, 0.10), transparent 35%),
+    radial-gradient(circle at 25% 60%, rgba(8, 40, 92, 0.08), transparent 38%);
   pointer-events: none;
 }
 
@@ -33,6 +32,7 @@
   font-weight: 800;
   margin: 0 0 42px;
   letter-spacing: -1px;
+  color: #08285C;
 }
 
 .trustpilot {
@@ -43,10 +43,11 @@
   font-size: 52px;
   line-height: 1;
   font-weight: 800;
+  color: #08285C;
 }
 
 .trust-star {
-  color: #00d18f;
+  color: #1E8A8F;
   font-size: 78px;
   line-height: 0.75;
 }
@@ -76,14 +77,14 @@
   border-radius: 8px;
   background: linear-gradient(
     135deg,
-    rgba(31, 42, 101, 0.88) 0%,
-    rgba(31, 33, 89, 0.9) 50%,
-    rgba(48, 23, 75, 0.92) 100%
+    rgba(8, 40, 92, 0.92) 0%,
+    rgba(8, 40, 92, 0.85) 50%,
+    rgba(30, 138, 143, 0.28) 100%
   );
-  border-bottom: 4px solid #8b47ff;
+  border-bottom: 4px solid #D4AF37;
   box-shadow:
     inset 0 -1px 0 rgba(255, 255, 255, 0.08),
-    0 18px 35px rgba(0, 0, 0, 0.18);
+    0 18px 35px rgba(8, 40, 92, 0.15);
   padding: 24px 30px 0;
   position: relative;
 }
@@ -95,7 +96,7 @@
   right: 0;
   bottom: 88px;
   height: 1px;
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(30, 138, 143, 0.25);
 }
 
 .review-card::after {
@@ -105,7 +106,7 @@
   bottom: -4px;
   width: 33%;
   height: 4px;
-  background: #35d5e8;
+  background: #1E8A8F;
   border-radius: 0 0 0 8px;
 }
 
@@ -119,8 +120,8 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  color: rgba(255, 255, 255, 0.35);
+  background: rgba(30, 138, 143, 0.12);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 42px;
   font-weight: 900;
   display: flex;
@@ -129,7 +130,7 @@
 }
 
 .stars {
-  color: #ffae00;
+  color: #D4AF37;
   font-size: 22px;
   letter-spacing: 1px;
   font-weight: 800;
@@ -140,7 +141,7 @@
   font-size: 20px;
   line-height: 1.42;
   font-weight: 700;
-  color: #f6f7ff;
+  color: #ffffff;
 }
 
 .client-info {
@@ -157,7 +158,7 @@
   height: 56px;
   border-radius: 50%;
   overflow: hidden;
-  border: 2px solid rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(30, 138, 143, 0.35);
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -169,6 +170,7 @@
   font-size: 21px;
   line-height: 1;
   font-weight: 800;
+  color: #ffffff;
 }
 
 .client-info p {
@@ -176,13 +178,13 @@
   font-size: 15px;
   line-height: 1;
   font-weight: 700;
-  color: #ffffff;
+  color: #1E8A8F;
 }
 
 .telegram-bar {
   height: 62px;
   margin-top: 30px;
-  background: #071052;
+  background: #08285C;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -190,6 +192,7 @@
   font-weight: 800;
   position: relative;
   z-index: 3;
+  color: #ffffff;
 }
 
 .telegram-bar p {
@@ -199,15 +202,15 @@
 
 .telegram-icon {
   font-size: 44px;
-  color: #1ba7ff;
+  color: #1E8A8F;
   line-height: 1;
 }
 
 .telegram-bar button {
   border: none;
   border-radius: 22px;
-  background: linear-gradient(90deg, #34b7ff, #8b5cff);
-  color: #ffffff;
+  background: linear-gradient(90deg, #1E8A8F, #D4AF37);
+  color: #08285C;
   font-size: 20px;
   font-weight: 800;
   padding: 8px 22px;

@@ -2,10 +2,10 @@
   width: 100%;
   min-height: 100vh;
   background:
-    radial-gradient(circle at 22% 7%, rgba(72, 255, 216, 0.18), transparent 16%),
-    radial-gradient(circle at 84% 36%, rgba(211, 62, 174, 0.28), transparent 19%),
-    #030719;
-  color: #ffffff;
+    radial-gradient(circle at 22% 7%, rgba(30, 138, 143, 0.10), transparent 16%),
+    radial-gradient(circle at 84% 36%, rgba(8, 40, 92, 0.10), transparent 19%),
+    #F5F7FA;
+  color: #08285C;
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
   padding: 60px 0 110px;
   position: relative;
@@ -18,6 +18,7 @@
   padding: 0 24px;
 }
 
+/* ── Benefit Cards ── */
 .benefit-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -26,48 +27,50 @@
 }
 
 .benefit-card {
-  height: 254px;
-  background: #12172f;
+  background: #ffffff;
   border-radius: 14px;
-  position: relative;
-  overflow: hidden;
-  padding: 62px 28px 18px;
+  border: 1.5px solid rgba(30, 138, 143, 0.25);
+  padding: 36px 28px;
+  box-shadow: 0 4px 18px rgba(8, 40, 92, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 32px rgba(8, 40, 92, 0.12);
 }
 
 .benefit-card img {
-  position: absolute;
-  left: 28px;
-  top: 18px;
-  width: 155px;
-  height: 155px;
+  width: 140px;        /* ↑ was 100px */
+  height: 140px;       /* ↑ was 100px */
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 .benefit-card h3 {
-  position: relative;
-  z-index: 2;
-  margin: 0 0 70px 162px;
-  font-size: 26px;
-  line-height: 1.05;
-  font-weight: 500;
-  color: #ffffff;
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #08285C;
 }
 
 .benefit-card p {
-  position: absolute;
-  left: 22px;
-  right: 22px;
-  bottom: 18px;
   margin: 0;
-  text-align: center;
-  color: #b8c6ff;
-  font-size: 18px;
-  line-height: 1.45;
+  color: #1E8A8F;
+  font-size: 0.97rem;
+  line-height: 1.6;
   font-weight: 500;
 }
 
+/* ── Earning Card ── */
 .earning-card {
-  background: #12172f;
+  background: #08285C;
   border-radius: 12px;
   min-height: 430px;
   padding: 64px 18px 28px;
@@ -84,7 +87,7 @@
 .ref-box {
   width: 165px;
   height: 62px;
-  border: 3px solid rgba(126, 116, 221, 0.65);
+  border: 3px solid rgba(30, 138, 143, 0.65);
   border-radius: 4px;
   color: #ffffff;
   display: flex;
@@ -96,7 +99,7 @@
 }
 
 .user-icon {
-  color: #b8c6ff;
+  color: #1E8A8F;
   font-size: 25px;
 }
 
@@ -109,7 +112,7 @@
 }
 
 .earning-text {
-  color: #b8c6ff;
+  color: #b7e4e6;
   font-size: 22px;
   line-height: 1.1;
   font-weight: 500;
@@ -127,7 +130,7 @@
   appearance: none;
   -webkit-appearance: none;
   border-radius: 20px;
-  background: #514692;
+  background: #1E8A8F;
   outline: none;
   cursor: pointer;
 }
@@ -137,26 +140,26 @@
   -webkit-appearance: none;
   width: 30px;
   height: 30px;
-  background: #f2ca75;
+  background: #D4AF37;
   border-radius: 50%;
   border: none;
   cursor: pointer;
-  box-shadow: 0 0 18px rgba(242, 202, 117, 0.55);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.55);
 }
 
 .earning-range::-moz-range-thumb {
   width: 30px;
   height: 30px;
-  background: #f2ca75;
+  background: #D4AF37;
   border-radius: 50%;
   border: none;
   cursor: pointer;
-  box-shadow: 0 0 18px rgba(242, 202, 117, 0.55);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.55);
 }
 
 .earning-range::-moz-range-track {
   height: 10px;
-  background: #514692;
+  background: #1E8A8F;
   border-radius: 20px;
 }
 
@@ -165,14 +168,14 @@
 }
 
 .earning-content h3 {
-  color: #b8c6ff;
+  color: #ffffff;
   font-size: 22px;
   font-weight: 500;
   margin: 0 0 3px;
 }
 
 .earning-content p {
-  color: #b8c6ff;
+  color: #b7e4e6;
   font-size: 17px;
   line-height: 1.45;
   font-weight: 500;
@@ -185,7 +188,7 @@
   height: 57px;
   border: none;
   border-radius: 40px;
-  background: #3a078b;
+  background: #1E8A8F;
   color: #ffffff;
   font-size: 16px;
   font-weight: 800;
@@ -194,24 +197,27 @@
 }
 
 .earning-content button:hover {
-  background: #4d0bb8;
+  background: #ffffff;
+  color: #08285C;
   transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(8, 40, 92, 0.35);
 }
 
 .earning-note {
   display: block;
-  color: #7f8ac8;
+  color: #b7e4e6;
   font-size: 13px;
   margin-top: 16px;
 }
 
+/* ── Telegram Strip ── */
 .telegram-strip {
   position: fixed;
   left: 0;
   bottom: 0;
   width: 100%;
   min-height: 62px;
-  background: #0b1142;
+  background: #08285C;
   z-index: 999;
   display: flex;
   justify-content: center;
@@ -221,7 +227,7 @@
 }
 
 .telegram-plane {
-  color: #229eff;
+  color: #1E8A8F;
   font-size: 43px;
   line-height: 1;
 }
@@ -235,20 +241,17 @@
   border: none;
   border-radius: 24px;
   padding: 10px 25px;
-  background: linear-gradient(90deg, #43c7ff, #377cff);
+  background: linear-gradient(90deg, #1E8A8F, #08285C);
   color: #ffffff;
   font-size: 20px;
   font-weight: 800;
   cursor: pointer;
 }
 
+/* ── Responsive ── */
 @media (max-width: 992px) {
   .benefit-cards {
     grid-template-columns: 1fr;
-  }
-
-  .benefit-card h3 {
-    margin-left: 170px;
   }
 
   .earning-top {
@@ -262,16 +265,20 @@
   }
 
   .benefit-card {
-    height: 270px;
+    padding: 28px 20px;
   }
 
   .benefit-card img {
-    width: 125px;
+    width: 80px;
+    height: 80px;
   }
 
   .benefit-card h3 {
-    margin-left: 135px;
-    font-size: 23px;
+    font-size: 1.2rem;
+  }
+
+  .benefit-card p {
+    font-size: 0.9rem;
   }
 
   .earning-top {

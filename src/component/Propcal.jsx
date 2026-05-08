@@ -406,21 +406,21 @@ export default function PropCal() {
             <p>
               It's recommended to keep more funds in your live account to account for
               high margin requirements and other variable charges such as spread,
-              commissions, swaps, and slippage. PropEA will use only the amount of
+              commissions, swaps, and slippage. forexacore will use only the amount of
               funds needed to pass the challenge or recover the cost.
             </p>
           </div>
           <div className="tips-card">
             <p>
               You don't have to wait for the funded account to make profit; you can
-              inflate your challenge cost in the PropEA settings by 10%–20% to make
+              inflate your challenge cost in the forexacore settings by 10%–20% to make
               some extra profit in your live account if the challenge fails.
             </p>
           </div>
           <div className="tips-card">
             <p>
               The funded account calculator assumes that the target is equal to the
-              Max DD, but you can set your own target in the PropEA settings after passing.
+              Max DD, but you can set your own target in the forexacore settings after passing.
             </p>
           </div>
           <div className="tips-card">
@@ -431,10 +431,10 @@ export default function PropCal() {
             </p>
           </div>
           <div className="tips-card why-card">
-            <h2>Why <span className="gold-text">PropEA?</span></h2>
+            <h2>Why <span className="gold-text">forexacore?</span></h2>
             <p>
-              PropEA helps you maximize the benefit of your Prop account with the
-              minimum possible risk. Join thousands of PropEA traders tackling Prop
+              forexacore helps you maximize the benefit of your Prop account with the
+              minimum possible risk. Join thousands of forexacore traders tackling Prop
               challenges every day.
             </p>
             <button className="get-started-btn">Get Started Now!</button>
